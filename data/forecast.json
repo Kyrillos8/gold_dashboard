@@ -1,32 +1,42 @@
 {
- "generated": "2026-11-28T18:24+02:00",
- "base_date": "2026-11-28",
- "base_price": 4825,
- "target_date": "2026-11-29",
- "estimate": 4843,
- "low": 4749,
- "high": 4936,
- "change_pct": 0.36,
+ "generated": "2026-11-29T18:30+02:00",
+ "base_date": "2026-11-29",
+ "base_price": 4850,
+ "target_date": "2026-11-30",
+ "estimate": 4883,
+ "low": 4791,
+ "high": 4974,
+ "change_pct": 0.67,
  "direction": "Up",
- "trend_pct_per_day": 0.73,
- "news_tone": 0.0,
- "news_up": 6,
- "news_down": 6,
+ "trend_pct_per_day": 0.8,
+ "news_tone": 0.45,
+ "news_up": 8,
+ "news_down": 3,
  "news_total": 40,
  "headlines": [
   {
-   "title": "Gold will reach $4,600/oz by Q4 2027 as rates fall, USD gives back 10% overvaluation – J.P. Morgan’s Tang - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEtiN2lYeXFnN29IbVhUQU9ZV0hBWk9ZcWFxTmxucEllczlFYWp3RGlQZ0VwbXFtWklNWGZfc3BFX0djdGFCc2xVWkxOQ21CdGphc09idHpMX0szZ2tjWGoxTzBZTThFMzdyOXFrUFVxTzhfSUZsVkZsX3Y0U0szQk1aZm1qMXVaaU8xc01ZVGJKVW5GNC1FeldJYVplR3Z3RFlwLWdyenplYU1VdjZUT3NycHNIUm9wOWpz?oc=5",
+   "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold Price Forecast: JP Morgan Sees Smaller 2027 Recovery After Friday Rally - Exchange Rates UK",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmQwRGJNelJuTW85SWREaG5HRUZSSWc5aDRYTGFudDcwY0ZJVlN1cnR3NlRYT3ZXS19tbDFyaXM2VFFXRU9pZDRsTWZBX1psVmI5by1MNlhGeXg3bmhXRjNZWjNCTFdUOFF2dmhORDB4N3FpZWFCNkhac0FGbFZLMWhycmlkd0JKaXhGRTgwNDNXOTFnVzUzVmlVZUtkaXA3SnNaejZwa1R0YWt3TzlRczA1TW14UVM0TFZaZ0RndkVMQjlndHVoazVHUE93bmxY?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDdKTnF6YTZtSFp3TXN3SkphZE9oZ1kzWmFqQjd6WXRpQmtJUGg5RTdwNk5IcjB1TWVvdHMzaDZYRDZEWWdGRHdOVGg2SjJzR0h6NTBOS0hERTNMbG42Njg3WE5XUWRaSzhlMERXUklHbVFHeE9WZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn0gHzAUFVX3lxTFAxWlA0eTRsdTY2dFRDN013N3h0cXBJYkxRcXBGUHAxbWwxQmhRVklBUUwzb1BOdDF0NEpPUkU0Qk1tNWJBMU4zRFJIRy1RaXVMN1lnY0k1UUNHQXNYd0lOcXB6Q1o0NDkyRlowR0c3TTBHYl81MjFCdGl5Z3dmQlpJWHhhMzM0d2ZPaEo3VnBOaHZCX0FLSC04ZThOT3BrNjI1MTl6Z0MwcjljZTV5RHdJZkRlYkxRZ2FCdUYzX2lxdWVuLVdlaWlsbkNBOWlWUHNWSFJQQWUyaEdSaDZycVNCRW1IbEQ2TkpBc3pXMDlKR2Q3aw?oc=5",
    "s": -1
   },
   {
-   "title": "Gold and Silver Price Forecast: Silver Leads Rebound as Ratio Falls - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbTNvNmdrVlhUYXQtcFBkNTlSSEFMQjNfRkl1STktMTE4VDBiXzJIY0U1RTBCZFBCNGhlbmVScG1vM2FSR25ld05RejhzeDVkOTNyb05fT1Q3S1ljZ2UzeE1XMk1FWU5ldGwxSng4VVVocXctRjk1R0NMTlRqbEdqZE1PQUR5MkZ3UGNGZzFFaXJPd00tMEIxdkM5Z0NabVlkZE13SGdNLS1qMy1OdDNjMnlSeElUQ0xL?oc=5",
-   "s": -2
+   "title": "Forecast of when gold prices will rise to 4,600 USD/ounce despite short-term pressure - Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXhPQzd2aUVFM1NHeHgyLXR1QmI5ekljYlNuZU5xUmF4NHJxajRJcEJvQTBMdTNEb3QxSU02akJ5NTE3akMtcnA4TER0bGtTQ2FKaU1JY3JCb3VoWlF1cUNyQWIyUTZzdzJUOWJOWHNvZFlQanhrclBrXzZRb3Y3UUhzclhRVlZlS1pxSkhZa2N4d09adVNoUmtRMGREYWlraVdUR005TWtsMjBKZkIycy1KSQ?oc=5",
+   "s": 1
   },
   {
-   "title": "Gold price forecast: Can the rebound gain traction? - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUE5yS2YzWTBYY3k5YThMNlhVcnVUSzZzR0hURFZWOU02aG85YUVJLVJkSUk0OEhQU0ZqRDBGWUU3RHIwUG5FYXVYekFrbXNaM1c3SjJKWEE3M2kwcDFwOUtxc196c2NKUnBTZS1FNkU4Um03U1g2LVlxd01FUWJ0bkdIcDNQNVdWOENMOFBNSkJRSTZVVmRPSWZPYmdianoyUXZ3ZGNsQWI2UEp2cWtKUUg4cWFoS1hMdUE3WkNPYmtLd2dOTVE?oc=5",
+   "title": "Gold forecast: XAU/USD steadies as the dollar rally runs out of steam - StoneX",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHhxMVhVRXJyNlJHcWh4bXJDWmFiS09ERG5vNEFaOVY1RWFvelV4YVg4Y3BkSDVISjNza0hzMmR0YldNZHlOVlQ4NXl3Q1dRSk96cWJkQ2o4X3JTdWZQcDVWNndKZFVQbm9aV2toSk5Za29sRGdOdENMc3hvZXN5ak9uMDFEM0hDVlJJRDdlYVpvRW1vU2FsYzRJYmljem8wT0lHTmVBYWtZYUVEUWVfTzBlOHRIeGc?oc=5",
    "s": 1
   },
   {
@@ -35,24 +45,14 @@
    "s": 2
   },
   {
-   "title": "Gold forecast: XAU/USD steadies as the dollar rally runs out of steam - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHhxMVhVRXJyNlJHcWh4bXJDWmFiS09ERG5vNEFaOVY1RWFvelV4YVg4Y3BkSDVISjNza0hzMmR0YldNZHlOVlQ4NXl3Q1dRSk96cWJkQ2o4X3JTdWZQcDVWNndKZFVQbm9aV2toSk5Za29sRGdOdENMc3hvZXN5ak9uMDFEM0hDVlJJRDdlYVpvRW1vU2FsYzRJYmljem8wT0lHTmVBYWtZYUVEUWVfTzBlOHRIeGc?oc=5",
+   "title": "Having just regained the $3,600 mark, will gold prices continue to rise or reverse and fall next week? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZXUS1UbG5MeXUtdFMyaGIzckNYVzFRU21oSWczcENZM0dSbU5ubk1EVEt0b1Y0b3MydGhRZWRkejZjcXZaY1o3X3hfekFRUDlFYjUwZmJZcngwN2Z6WU5NVm50VVVpTnBvSTFBeWI3Z2FhYmZZU2tmWnFmQk9jR25yWXVWYU5wd0hCdHc0OFh5cWxxV3A2MHJhUUQ4VEZ2N1E?oc=5",
    "s": 1
   },
   {
-   "title": "Gold price forecast: Fed rate hike in December may limit recovery to ₹1.30 lakh per 10 grams by 2026-end, says expert - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSS1wSFJjclpDQzhXOXBYY2R0UTMxLTNVemdRRlAxaF9SME9weWNvQks3a0dhTER3Y1dMd25XX1AxMXlkOWZscV9HQlctUFV0bjJubzNvTDIwX1JjaG4wOFk0aDNQRDMwQVNzSXVvU0xNZDBrYlZqUlhyeHB4SzJoLXAxakc2dDg4MEFlX0RsUkhTWFhha21fUkZJdUNNZGpuUWptVFpQUHdxb19Nd3ZWdl9Sb2VvQUZBWk5jY2xVbVhQRDBqSlhXNHVFZkdydDNJTEZldkstWUtWSGN5Skl6RGlkR0NNV2Q2MzE5Z1hONnhRM0hfX28wSEJMTmFDczlsakJFRzdTc21TX3FxRERN0gGUAkFVX3lxTE1FVVNONG9GZlJqSVBzaEJWcXo2bFhBSFc4WEUyLWszZlhSeS1YSTlTYm9WUEZrbEtXVTlxcnVNOUtXd2lab2ZLdm1RTGxDWkNCX1RpMWFGeGp5ejlXRjJ3VV9yS1VJcmlvdlRjSVc1S0c3MVdDYnByNW11WFhDdlNfZVlMbHpGVU9sajJOdkZUWXRiLUotd3llMF9QNDhmNTRfYWpBTGxSYXBjT3U5endNTlFBeERELTlmcjg5TFUybWdjZjJyZE1sbmJtd1J5WUFzSFIyYk9wLWVBZU43dWpCeEJoTEo0M0U0V0U5SXFKSmxhRGJ6M3l0cXhrN2dpWjM5X3ZGZi1DVndaUUZVQV9YeXZxYw?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD eyes weekly gain after hitting 15-month lows - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGNmNnU5UXhtOGNEMUxoOW9MbnV3dlBTMVZqUGRsTUdJMElMTWxNOENLSW94TTlUVGJIRUhHT2pYOUJKOENtcXNzMXNzNEFfV1FUbjQ4ckJnLW5iUkRvUVgyMkg3VVVWVFYzR0dyYnhQWTM2Ym9mTVRhNEc5NVlScV81b2xVVmoycjd2MHoyV3JpcF9wb3N0ak9vQXh1cWlLQy1yal9rSy12Rmd6cmMzclpfRXJCbVZuZXhn?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold price rebounds above $3,660 as tech stocks recover despite Fed rate hike fears - Equiti Global",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX1E1Z0hiOTZsY0tQLTBJOTl2WUtPUnBGdHVEaXRtS19NbTdocVExc1dNbmZEaG15UzhPdXBBQ0dvdmE5VGZTM0hYcFR3Vnh5UWFIdlJzTmhTWE1SM2lXWEZMNmc3amUya01ybWtiRC02NkdqcDJKdW5ISzU4LWhjRWQ4d01ybmNaRUhNN1RoaVVWYXJGeFoyeDdaa3V1OW1aVTdwakdR?oc=5",
-   "s": -1
+   "title": "Gold prices today, November 29th, have unexpectedly surged, rising nearly 3% this week. Why are most investors still predicting a less positive outlook? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeEZNdWxpVUU4WVJiY1NyaU54UmFXLWhCWjU2Y3h0VUpoZTdMVWV4TTk1cUwyRWx3a2NydmxTZkhIVlUzaWpoRVh5d2VBY3h1eEt6TjNKb2F2NTlKOFdjd3ZPWEJlbXNoTXJMMkw3Q0haR2RqQ0w3S19ycUJYSF84RlVyQ3o4bEROOTR6cFVyVFY3elFoeE91S3JfY2ltUXBYcHYxamRtcno4eGNPWkI4dHZDUThTMHFLOEt0V2FMVzRORVVNREhZOUQ5RUV1WTFxalpYdWFOZjI4UlZGWjBtZWRaT0pzZUFkSkNRUzg0VQ?oc=5",
+   "s": 2
   }
  ]
 }
