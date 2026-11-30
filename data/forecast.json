@@ -1,58 +1,58 @@
 {
- "generated": "2026-11-29T18:30+02:00",
- "base_date": "2026-11-29",
- "base_price": 4850,
- "target_date": "2026-11-30",
- "estimate": 4883,
- "low": 4791,
- "high": 4974,
- "change_pct": 0.67,
- "direction": "Up",
- "trend_pct_per_day": 0.8,
- "news_tone": 0.45,
- "news_up": 8,
- "news_down": 3,
+ "generated": "2026-11-30T22:30+02:00",
+ "base_date": "2026-11-30",
+ "base_price": 4821,
+ "target_date": "2026-12-01",
+ "estimate": 4828,
+ "low": 4740,
+ "high": 4917,
+ "change_pct": 0.15,
+ "direction": "Flat",
+ "trend_pct_per_day": 0.16,
+ "news_tone": 0.12,
+ "news_up": 9,
+ "news_down": 7,
  "news_total": 40,
  "headlines": [
+  {
+   "title": "Gold loses lustre but bullish outlook remains untarnished - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOQXN3Uk9yYWRiNDJFcHRyM1pORVdINzJVLUZRczk5MDZEN0xJWFpxV3Q0ZV9LNEJCUmtMMElnNFRFYnlweC1rbHNRYlRaRHpnRXk0TWJ2RU4xTTdONFFvNmVsekwxQlExbzctcko1cnhIem9rV3Y2cmFHeTlrNVFkeGR5c2lUeUFHUFhfWEYtNkRQUUNjazd4eVBhY2VndHcyWEpkVkVUNEVSR09WSWJ6US1FRjJTRTNfZkFVTWxnT01XT3NPMFRncVhtOGFxZmlLT3FiTUdHZlkzclRzMTBHbndoNWhsWWU5eldLeUJDNUowcTFrMG5NU2Ntcm9ieUQ4eGZWeEs0ajZKNHU4SlE?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold forecast: XAU/USD remains in bearish trend despite bounce - FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkh0UDhGbTVUVERMSmE0ZkI2am1Vb3hTVU9ueF9vdmV5bHQxdWdLa0llQUpULTZ5dWREZk5nMVQ4SHlOZExUbFlJQXlvZFpTUFhxeXdDSlR2cXQ2U3NyWHVmeFQ2LVlkcm85QngxM0RMbVJZRE1BSWxVVEhIRVVtaGpUMDZRZnpmSWU2enRTQVhPc2xzOGI4QnE2R0x6dDRQalJQZEZkakk1WnJN0gG4AUFVX3lxTE02bkNGM28xUWJxQU9jLXVlbXhCZE1PZ1FnbEtoekc5X2ZvRDBNNS13cEFMY1h2dXd6bklTMEZGcEtGU3BoeWRDeFpfMEVnX0EybkVvUjg1djlCS0dtVmo5UW1SeWZzUHotd3ZkTlZBTUtRTWhnZHlSY0x2ZjhzanEtVE1DMTdzYVM1R3RoWFJ5QnhreHFWRHVORnlvdzNhZUhfYi1ySW40UjhjQ1Qzbjdsb2tRcFA4T1k?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Fed Rate Hike Odds Hit 95%: Is GOLD Price Headed for a December Crash? - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeWZTbTAzVm1WdGJ6V3dEZ3VIamdRb2F3d2d3eHFnZ0h5cWNqVzZKdktJQmc3SG9PaUVvTVpOTG16cVRpNllhNXJNWHZieFRrbmlHSHFCSGVFajdQNC01S1ZKYl8wRVdHcnFUZ3RoLXJNZjRTVWZraEdGaGdVMDFtNWZncm5lUTZaVE1Qb05nSnlUdXNTdXJKbUZZMlVpQQ?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold futures outlook: Bulls regain momentum, but can $3,731 break? - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQam50bkVnWUJ6SnctODdGM2hmNzlWTHZOOTBkQS1MdUpjTjFkdU9Ob2ZGQ1FtTktZUEtuTXEzQkFQY1ZpWXd4UGlTWnByQ1hHcGRkcFhxRWtEN0VGMmxVQUh2Z0phNVJ4WjlBYTlHdGw1MXp3akh2R1BOaXc5ZEhTcUJKbzUxTjUxSGo4blNIQVlKZURaX0VkLWU2WndxOW9BSnFn?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Why Gold Prices Skyrocketed: Uncovering the Key Reasons Behind the Recent Surge - 36Kr",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QeG1pTjNacDBOdnlfRmg2aE05bDkweU1qdnF2R3VjaWFDaHo1M3JkY3JidVJaSUhtUGdVVXNmUEtxSmlYdEFLSXJSZ2ZISEhIeUdJ?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Global Market Outlook: Tech Recovery Faces Rate Hike Risks - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUGFsR201c09lZUpNdFJscS05N3NYcXRSbVh6VlNkVldlZU9tektlNld0US1Oa3pHaG1hLXVHVjNsVThtSUdkT2JtUTMtcGJ5Z3RTTFJCUTVEdzlWdGZ3emhWSUFDVU5sTFpIRkI4eUlwNGNPRktQSHpzWVB5bkxaYW9TVUJzTkp3OUZTNVZvdVNBaERJb0VaVUF5ckVzdDZnTnM5S3pKWXBnNE9Y?oc=5",
+   "s": -1
+  },
   {
    "title": "Is gain in gold prices short-term? Here's what experts feel about move towards $4,500 levels - Livemint",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM0ZZLWNPN3l4d2ZzYzJwcThUTk1CN0JwNG1lLVF3UDdob0FjVm1ITmNNYS0yem5RWUJTdWFibG5xZWJ3RWtlM29JSEg4RzRmSUM3LVpyV0h6cllCS25LbDhyQWIzbzg1Tk52X2NESnloZW5GcktxZWFuZVdwekNJS1BmNzA2d3BVa3hnV21lQldlM01qSjRnbWtfOTQ5bG5xVTNtV3JCWG5nMDc5NnZuemxZWWNmeWtfM3dSYTZUQzY1bTdpYkI4NUdvWDZxTWotb1AyaXZ5Q1E3RGF2VzdWZVp4UEtESGRvRG1lN1Vyd1hPZTJ6RW5uRGRjMC1OaU5j0gGGAkFVX3lxTE1DVkN6WDc2SzJYUllIZDQxd2w5Y0w3X0RiOWRHTXlGS2RxQVNhSU8xcy1KbmJWY1NPdjNjLWZDTmc2Z243dkxlLVpkd0FwTkxGS0ZrM0U2RkR1SU1zNVU0UGRzV3dIUF9FMjl4aFZ3Zk5oMGdoWmVHUDE3THZmVWVxSjFXcXJ6b3hSbWZ5Q3o3Vk1lN0lBXzBhNFZOSzhVejE2cDRick83V0pFa1RqcHN2M1RRS2p0TU1IN3RFN0xxVWJJTVRFS0hVbFMzWENWbXNCNlBmcU52TmVhZTdEdWtxRnM4Y3ozY29jVDN3bVNMN3NwVXM0bk1haER0UjdCM0ZXR2hITXc?oc=5",
    "s": 1
-  },
-  {
-   "title": "Gold Price Forecast: JP Morgan Sees Smaller 2027 Recovery After Friday Rally - Exchange Rates UK",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNmQwRGJNelJuTW85SWREaG5HRUZSSWc5aDRYTGFudDcwY0ZJVlN1cnR3NlRYT3ZXS19tbDFyaXM2VFFXRU9pZDRsTWZBX1psVmI5by1MNlhGeXg3bmhXRjNZWjNCTFdUOFF2dmhORDB4N3FpZWFCNkhac0FGbFZLMWhycmlkd0JKaXhGRTgwNDNXOTFnVzUzVmlVZUtkaXA3SnNaejZwa1R0YWt3TzlRczA1TW14UVM0TFZaZ0RndkVMQjlndHVoazVHUE93bmxY?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold price prediction: Will it fall below ₹1 lakh per 10 grams in the next six months? Here's what experts say - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbDdKTnF6YTZtSFp3TXN3SkphZE9oZ1kzWmFqQjd6WXRpQmtJUGg5RTdwNk5IcjB1TWVvdHMzaDZYRDZEWWdGRHdOVGg2SjJzR0h6NTBOS0hERTNMbG42Njg3WE5XUWRaSzhlMERXUklHbVFHeE9WZmRqZHZjRzVzeXdjdFB4RVhId1p1X19EZ01zRW0tSmdTODVGM0R2R3BMelpSQ3N1UEpFSlNPdmJVMFZJS3oyQ3hwOGF2UDQ3U1pIcUZRS2kyZi03YlptME5BUnZ4MDZwT1NOcVFyVmtjVTdOYVdscGF0clIySVhn0gHzAUFVX3lxTFAxWlA0eTRsdTY2dFRDN013N3h0cXBJYkxRcXBGUHAxbWwxQmhRVklBUUwzb1BOdDF0NEpPUkU0Qk1tNWJBMU4zRFJIRy1RaXVMN1lnY0k1UUNHQXNYd0lOcXB6Q1o0NDkyRlowR0c3TTBHYl81MjFCdGl5Z3dmQlpJWHhhMzM0d2ZPaEo3VnBOaHZCX0FLSC04ZThOT3BrNjI1MTl6Z0MwcjljZTV5RHdJZkRlYkxRZ2FCdUYzX2lxdWVuLVdlaWlsbkNBOWlWUHNWSFJQQWUyaEdSaDZycVNCRW1IbEQ2TkpBc3pXMDlKR2Q3aw?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Forecast of when gold prices will rise to 4,600 USD/ounce despite short-term pressure - Laodong.vn",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNXhPQzd2aUVFM1NHeHgyLXR1QmI5ekljYlNuZU5xUmF4NHJxajRJcEJvQTBMdTNEb3QxSU02akJ5NTE3akMtcnA4TER0bGtTQ2FKaU1JY3JCb3VoWlF1cUNyQWIyUTZzdzJUOWJOWHNvZFlQanhrclBrXzZRb3Y3UUhzclhRVlZlS1pxSkhZa2N4d09adVNoUmtRMGREYWlraVdUR005TWtsMjBKZkIycy1KSQ?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold forecast: XAU/USD steadies as the dollar rally runs out of steam - StoneX",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaHhxMVhVRXJyNlJHcWh4bXJDWmFiS09ERG5vNEFaOVY1RWFvelV4YVg4Y3BkSDVISjNza0hzMmR0YldNZHlOVlQ4NXl3Q1dRSk96cWJkQ2o4X3JTdWZQcDVWNndKZFVQbm9aV2toSk5Za29sRGdOdENMc3hvZXN5ak9uMDFEM0hDVlJJRDdlYVpvRW1vU2FsYzRJYmljem8wT0lHTmVBYWtZYUVEUWVfTzBlOHRIeGc?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold rally puzzles investors: Prices rise despite stronger dollar and higher yields; expert sees ₹1.50 lakh in one year - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOHMzMTkxTkRKdTNTRGVGS21zcnhLSkp2Y3RvVjg4NXZESjVVUEkyeHZfOVVaRDRURC1Pb2cxa3dnMXNBd3RmV0pwU3BXM2twdFo2c0t0aG03NnMwRHlremhZYWl2UjNWeVMwM0Q3aXRtclU5ME1SNmRQalpTOGZZZVN2RXRCaWF3S2pqX1ExREFxSU5sN1VqdVpSb1F5NExLWlVXNDlrTDRKcGpqY2JNNDE0U3FwS0M1ejhmd1FicWVMelBRSHFHdFVnVGlDd2poalQ5cGk0UVQxd1doR255VG5lZ0ctT0hQSERBSGhhXzJtdV9UREFKR1E2ZkRhXy1FY0wzYzdNaHdwTTFESElKdkV30gGXAkFVX3lxTE55RVpLcmNWVFhaSE5qdG5la2EwR2hxSmxZWkdXcmtySmg5VTVSdXZheERaeklHVGJrYzNPSXBQRFBqLWVJd2FMY05Ma3hKaEhXVGtCM3RvbG1NS09rYzdUOWk2aFJ2LXFpTmNSdEJzbmhsVUpKZ2JLb3F1VTdqdjZ4bmhOT0h5WWR1S2NycXdQYmNWRVdQMEpzeWgyTFN3VXZuYnlSQlFNSDRFM2J2bWV4WkdaU2diX3dib1VTWXc2eW1tZ29KQ1BUMzhYUlRDQmdTWHZuOEFnWk44TUdXdm9pUHdibmRNVEM1YTFKR3BhbDZvc1JiVXBGU2pEYzBfaF9vSDZ5SmxJX2VabzhkTUI5WmJoNDFPMA?oc=5",
-   "s": 2
-  },
-  {
-   "title": "Having just regained the $3,600 mark, will gold prices continue to rise or reverse and fall next week? - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZXUS1UbG5MeXUtdFMyaGIzckNYVzFRU21oSWczcENZM0dSbU5ubk1EVEt0b1Y0b3MydGhRZWRkejZjcXZaY1o3X3hfekFRUDlFYjUwZmJZcngwN2Z6WU5NVm50VVVpTnBvSTFBeWI3Z2FhYmZZU2tmWnFmQk9jR25yWXVWYU5wd0hCdHc0OFh5cWxxV3A2MHJhUUQ4VEZ2N1E?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold prices today, November 29th, have unexpectedly surged, rising nearly 3% this week. Why are most investors still predicting a less positive outlook? - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeEZNdWxpVUU4WVJiY1NyaU54UmFXLWhCWjU2Y3h0VUpoZTdMVWV4TTk1cUwyRWx3a2NydmxTZkhIVlUzaWpoRVh5d2VBY3h1eEt6TjNKb2F2NTlKOFdjd3ZPWEJlbXNoTXJMMkw3Q0haR2RqQ0w3S19ycUJYSF84RlVyQ3o4bEROOTR6cFVyVFY3elFoeE91S3JfY2ltUXBYcHYxamRtcno4eGNPWkI4dHZDUThTMHFLOEt0V2FMVzRORVVNREhZOUQ5RUV1WTFxalpYdWFOZjI4UlZGWjBtZWRaT0pzZUFkSkNRUzg0VQ?oc=5",
-   "s": 2
   }
  ]
 }
