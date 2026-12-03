@@ -21,3 +21,4 @@ date,price_egp,note,source
 2026-11-29,4850,"Market rate (gold $3,668/oz x 54.82 EGP/USD)",gold-api.com + open.er-api.com
 2026-11-30,4821,"Market rate (gold $3,656/oz x 54.69 EGP/USD)",gold-api.com + open.er-api.com
 2026-12-02,4697,"Market rate (gold $3,602/oz x 54.08 EGP/USD)",gold-api.com + open.er-api.com
+2026-12-03,4767,"Market rate (gold $3,660/oz x 54.00 EGP/USD)",gold-api.com + open.er-api.com
