@@ -1,19 +1,24 @@
 {
- "generated": "2026-12-04T18:24+02:00",
- "base_date": "2026-12-04",
- "base_price": 4880,
- "target_date": "2026-12-05",
- "estimate": 4900,
- "low": 4804,
- "high": 4996,
- "change_pct": 0.41,
+ "generated": "2026-12-05T18:35+02:00",
+ "base_date": "2026-12-05",
+ "base_price": 4935,
+ "target_date": "2026-12-06",
+ "estimate": 4956,
+ "low": 4859,
+ "high": 5053,
+ "change_pct": 0.42,
  "direction": "Up",
- "trend_pct_per_day": 0.73,
- "news_tone": 0.08,
- "news_up": 7,
- "news_down": 6,
+ "trend_pct_per_day": 0.57,
+ "news_tone": 0.23,
+ "news_up": 8,
+ "news_down": 5,
  "news_total": 40,
  "headlines": [
+  {
+   "title": "UBS Lowers Near-Term Gold Price Forecasts but Maintains $5,000 Target for End of 2027 - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQWZ1YmhCWThYNEZ0OUgyQjlEcnJXN2tHODJMWVVUM1lQLUJpTmhKRkdFZkRhZmk0NU9SdzRBU0g4SnRoOE9GVk80UGlsSm1YTklmdnBETHF1Rzl1TmxzX2FQT3o4U041aVlIZk91ZjV2bjhGNEdVNVBXRWx1OWdEVGxPbkF2c3daQWxwb2FpNVljYkIxc1ZtMUt6TQ?oc=5",
+   "s": -1
+  },
   {
    "title": "Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0xDSEJNU0d1dUliUkN0c2JjZDJKQ3BTWm1uckFvRENDRFBVSkRIdU5BcDJjakNtbzkxY3M3ZDFQYTVWc0p1OWRpaDkxNEc5RldxZncxWGk5ampPSk51MU1rNGtBeTNoMF9tMk1MYV9ydnAzZ1BpX3I1a044dksxb1N6aVZDb1ZJWnZlTzQwSGstV3RPbm9LdEh5Y2dKc0ctZHRWbTJhakI2VDkwVF9oQndGVmlHNDIzNlB1Q0ZQbUk2VHZ6Ny1EeE1VLXZtUEZFeW0xQmpnN2pmOEJDTnJlY1ZMNUdsUDdkVDU5TTl0Ykx5Qnpxc0tpN0c2UVZYV1U?oc=5",
@@ -25,33 +30,28 @@
    "s": -1
   },
   {
-   "title": "Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55eFpud0ctZXVxR2J6NnY1M041QjhfNzd6cUtsb1pxSTBvdDdFQ3RmVUJheWRsdWxGeVpFLURkYlBlckV1SDdiZVVFLV9qdldMWmdZTWZWVTJEaHJydG9xcG9jLTdnY1g4bnl6NVViOFZET1lCanc?oc=5",
-   "s": -2
-  },
-  {
-   "title": "Gold price forecast: Up nearly 3% in week, expert sees yellow metal breaking above ₹1.30 lakh; what's driving the rally? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQb1VaSmtBWjVEeXBsdVR0cDI3Y1hLOU5RclcxbHphU0V5VGpFTFFtWUZETVppejZDVm96dmJTWUxNekNKTFVrWC01enBZVEgyX2lmT3NDaUpza2dCX1hnbFB4RXFiak5Xd01hQW5NVDdEaWVXZVVVXzhfcENaY01RQVlLbWtJZ2JOZGNNbHlrQXk1MzNrVTk0M3JBbFZodWd3cE1wU1hkYUMzTUxTb1I2UXgwUEpjWmtPOXM5cXlqVjZKTnRUTG50TzFRYzFHYml5SlRRSVJ4djlwcGpBZi1SM1ZrdlZDVGRHbEozek55aC11WUxlNDc5NjNwd2NDTmlWVVNfTVFUc0pQQWFrWXfSAZMCQVVfeXFMUGNGRGdCMVdQM1hIeE1iY3J1M1BCX0ZGM2xMNzUwTHIzY1lzV09ETXBDcDNOc01PdUFsZlZlcFpOODQzN0Rrd2FDRElTbEcwVjFvV01TSXluM3ZYZGNXcEhyOEV6eUpHSU9FbzZJZGd0RUEzb2U0Z2FyS1NzaVBoV05ZUmhPZ3FQZWhud2ZtMzZfdTNna3p5Z0wyUE92aTRreWVNWDNrOFM1bzMzSkVCaFdrTlZ6V2lRUDVsZmg3ZmpyUUZzOGhUXzZQV0pxdHBqYWw4bHUxMElNQmEtZU5iTE5SWURBS2NwVG9RMjFpNUhhUmlJTXgwS1UzeENidmV5LVdUQ0lZWVlaX1FQdHpFTlliNlE?oc=5",
+   "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5",
    "s": 1
   },
   {
-   "title": "Gold price gains as soft jobs data eases higher-for-longer rates outlook - Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWmtMaTdQWG1kLURLNXFiUGNwSmRlaEJNS3RTRjFnYlM2ZGFYdUpyeXpsRll5SVVPSWlZQTliMThFc09oUGlIVGR3SzZOb05rd1EwWDVnRjBWLU5hTnhDTTIyT29lUlRIRzFweDB3WXFfVFZ5VmQ0aDMtaU5VYy1jRWF6LWdiWk1DUTNkbUdsV1A4dE5MV0FwRzltLXJRZTVydkE?oc=5",
-   "s": 3
-  },
-  {
-   "title": "Gold Faces $3,800 Resistance After US Payrolls Fall by 6,000 - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0JRNS1URjVYSVpVTUU0MFEtRjZEcFd3QUlpaHBmVjd1bGU1UHhnR2lzbTNmcFF6UG56SEVDRDQwTnE3ZThHV0hkSUFOMkktajFyVjNQZ3l0empsUjNBX05VOXlpc2E0WDRoendYbmk2YUxBR0taNXlZQ1c5MDdtcU1nVUNjaUZkaFhic0wyUHlPeXdCNDJWdHJqcDcxWUtYNl9VNHBfWDNtblZy?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold risks falling into the low $3,000s as hawkish Fed fuels U.S. dollar rally - Analysts - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0lnbTlUODJyLXV6c1FQcHdpTjRjeHRWSUFVbXZsOUEtMFhzSmpSUDRvYzU5SllLR3NrR0RCN1lCdUpuZi1NV0l0RW0zS1gtcmhMMVY2T1pPdHNCTkFWQlM3V0pqMUdxc0tra3pURjZuZFM4N25kRERyYmdEdVczM1QtTURnd180dGlNZ2tDX2VmcEpnNnRnTHRrQzQyYnFKU0UzYUpEdEtBVjdhcHRfSm5SQ0dBTjNj?oc=5",
-   "s": -1
+   "title": "Eton Pharmaceuticals (ETON) Price Forecast: Successive Breakouts Strengthen Bullish Outlook - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmZVRE0wUVFiQlYxUkJWTUM2TE02akhSVElCeTkyMW1rekNQY1ZCbjJvbEt4eHphb2hjbWhwcF8tajN0X0hSRW5mRmNXTHdkUGROaGlJOHoxUWlRSUJsOXF1Sm9JT2tRQkZZamcyRHk4RDV4M0xQRHhPSkNnV3hYb3VaMFAzdU53WXhFXzItZWRkSWE3d2o5c0swYlNiRW5ZeThCQkFqaUMzQjhBRHE2SEI4YUtzaUpRNzZmUEFlNjdfMTdYLTFCbFJiRjJvNzFMZEpfQU1R?oc=5",
+   "s": 1
   },
   {
    "title": "Gold jumps above $3,700 on softer Fed rate outlook, US NFP data looms - FXStreet",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnJsa0NCY0VrZC13WHh2Z3BoUlhFSlZFTnlDYzhuNXV3NU1DeF9QS1dobmdGYXRIdlRrZHdJN1o3dWdTUk9NV015ZlItN0pDWkMzNmtLOXVJYl84OElrY0dVdlJTRTBHdlNqY0MyN09QekN0RjlDeEx0RURYUHRWWUFvMGxBc0M0UGJKeU9TM1dMejZkWEZycUNrRkE2bmZqcGRVUUVaZndnc1o1bjAw?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Experts make surprising predictions about gold prices for the week of December 7-11 - Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1V2ZGt5dl8zUzNqbHFRWXRGMHFpR0VhWVN3MnBZUzZGeFZ3WHJUMHkzbTBuZEw3UVloMlZvZFpOdTN3WXplVThXUkxvdFF0X3BWRjA1NEp1QmdOYlJSc0w2NmhmQ18zUE9uWV90bG84TEZXN2hoZXJFRF9rVDhVSXVLRURuUGxSNjFLR2g3cGw4aGVHam1UR0lCM2ZEZzRTUVE?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2dpNWtWSHo0Q0tOVzZxeVNXdERtWlFCclkxYlc3YlZSVjhLY29YU2dLcjk2MGFrc2hxbUFsQmFmV0JoV01XNFZvekdBMGVPbndwSUhHSWxuVTlmUF9JaFNJNUhoNms2Y3VNWkI4NDExOTdNaE5iVEl6TWZiMVZHUGNQQmI1Q1dJdkROcVp1MmVHR09IM1JpT1Q4VENEUQ?oc=5",
    "s": 1
   }
  ]
