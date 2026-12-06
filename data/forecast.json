@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-05T18:35+02:00",
- "base_date": "2026-12-05",
+ "generated": "2026-12-06T18:35+02:00",
+ "base_date": "2026-12-06",
  "base_price": 4935,
- "target_date": "2026-12-06",
- "estimate": 4956,
- "low": 4859,
- "high": 5053,
- "change_pct": 0.42,
+ "target_date": "2026-12-07",
+ "estimate": 4972,
+ "low": 4875,
+ "high": 5069,
+ "change_pct": 0.75,
  "direction": "Up",
- "trend_pct_per_day": 0.57,
- "news_tone": 0.23,
- "news_up": 8,
- "news_down": 5,
+ "trend_pct_per_day": 0.52,
+ "news_tone": 0.82,
+ "news_up": 10,
+ "news_down": 1,
  "news_total": 40,
  "headlines": [
   {
@@ -20,29 +20,24 @@
    "s": -1
   },
   {
-   "title": "Gold price today, Friday, December 4, 2026: Gold opens higher again ahead of Nov. employment report - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0xDSEJNU0d1dUliUkN0c2JjZDJKQ3BTWm1uckFvRENDRFBVSkRIdU5BcDJjakNtbzkxY3M3ZDFQYTVWc0p1OWRpaDkxNEc5RldxZncxWGk5ampPSk51MU1rNGtBeTNoMF9tMk1MYV9ydnAzZ1BpX3I1a044dksxb1N6aVZDb1ZJWnZlTzQwSGstV3RPbm9LdEh5Y2dKc0ctZHRWbTJhakI2VDkwVF9oQndGVmlHNDIzNlB1Q0ZQbUk2VHZ6Ny1EeE1VLXZtUEZFeW0xQmpnN2pmOEJDTnJlY1ZMNUdsUDdkVDU5TTl0Ykx5Qnpxc0tpN0c2UVZYV1U?oc=5",
-   "s": 2
-  },
-  {
-   "title": "Gold price forecast: bearish flag forms ahead of US nonfarm payrolls data - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSV9PUnJ1ekMxT09zRkdneWxHTHZiRGJrRVNxSUJfNXRUTzJ3dk1tNXZFQWlmdThFdzlmR1AxeUtyY2RBOUVZbkg5UVNMV2xBaWNqa1J4bEgzNXV6REQxY25Da0dReG8tWV9TZVk4LS1XWUhIT2czY2xhSHFWNS1kZ2hKYmRGZXpSWDFTYWZNb2tLYzEzSnlLaWFyVnJmcTZDeXZvVGdGeFF3RWNSNEZmbngybC1lZUZqMmpZTUUwbllEVkRudzNLSw?oc=5",
-   "s": -1
-  },
-  {
    "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5",
    "s": 1
   },
   {
-   "title": "Eton Pharmaceuticals (ETON) Price Forecast: Successive Breakouts Strengthen Bullish Outlook - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmZVRE0wUVFiQlYxUkJWTUM2TE02akhSVElCeTkyMW1rekNQY1ZCbjJvbEt4eHphb2hjbWhwcF8tajN0X0hSRW5mRmNXTHdkUGROaGlJOHoxUWlRSUJsOXF1Sm9JT2tRQkZZamcyRHk4RDV4M0xQRHhPSkNnV3hYb3VaMFAzdU53WXhFXzItZWRkSWE3d2o5c0swYlNiRW5ZeThCQkFqaUMzQjhBRHE2SEI4YUtzaUpRNzZmUEFlNjdfMTdYLTFCbFJiRjJvNzFMZEpfQU1R?oc=5",
+   "title": "Gold Prices Jump as UBS Revises 2026 Outlook on Dec 5 - cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrNVJpb3Y3TkM4cVBtem00UXFmYTZNUFVrMW9qZUVpWFNwSWdUTzlJc2ZPelhlSHp5QzZ1a1NTNFBYS3RpUUtLQ2otR3l4SXFrTGJZTGRQMTljYVlybFln?oc=5",
    "s": 1
   },
   {
-   "title": "Gold jumps above $3,700 on softer Fed rate outlook, US NFP data looms - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQnJsa0NCY0VrZC13WHh2Z3BoUlhFSlZFTnlDYzhuNXV3NU1DeF9QS1dobmdGYXRIdlRrZHdJN1o3dWdTUk9NV015ZlItN0pDWkMzNmtLOXVJYl84OElrY0dVdlJTRTBHdlNqY0MyN09QekN0RjlDeEx0RURYUHRWWUFvMGxBc0M0UGJKeU9TM1dMejZkWEZycUNrRkE2bmZqcGRVUUVaZndnc1o1bjAw?oc=5",
+   "title": "Will strong Asian demand during the 2027 Lunar New Year be enough to push gold prices higher? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS05VZlVjT21hTXBYODM0VGF2SzM3eVRFYTF5U0FCcXRQZ3c1bm16YmcwSGYzQldIajNIQUhOZDhnLTNSWnBkbHNyZ0RVRlhMSHpNVVliWEUzRHZQTnNZNVMwWlhFdU04Y3VoYnBNQ0VpZ2VCYjVCak4tbFRZYkhZVUJxUGdyVXhW?oc=5",
    "s": 1
+  },
+  {
+   "title": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNem8wSEFfLUhNYTYybnRyM19vVFkwRGJNRTAxS1I3bmZZcGhkOWZDd25DMFZBUm5peVpBay1wZWk1dl9TQ202WXFGOC1wc2VKdWdxNm0zX1M0QTJHeFFxdi1DRDRTalpiVkQyTWxxOXFKMTRLTjFaYWJkY3BlMFVwNFRzRnpuUTVONXJKRUF4TC02SDBuSHFOU2FKcllqRnJXZmlhT3hRWW5id3dZUnZMWS1hb0FlNUJYWmxn?oc=5",
+   "s": 3
   },
   {
    "title": "Experts make surprising predictions about gold prices for the week of December 7-11 - Laodong.vn",
@@ -50,8 +45,13 @@
    "s": 1
   },
   {
-   "title": "Gold Price Prediction as XAU/USD Surges Ahead of the US Jobs Report - CoinGape",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2dpNWtWSHo0Q0tOVzZxeVNXdERtWlFCclkxYlc3YlZSVjhLY29YU2dLcjk2MGFrc2hxbUFsQmFmV0JoV01XNFZvekdBMGVPbndwSUhHSWxuVTlmUF9JaFNJNUhoNms2Y3VNWkI4NDExOTdNaE5iVEl6TWZiMVZHUGNQQmI1Q1dJdkROcVp1MmVHR09IM1JpT1Q4VENEUQ?oc=5",
+   "title": "Gold prices are rising today, December 7, 2026, showing signs of forming a bottom, with supporting factors rarely as strong as they are now. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRl9ibU5obHdwbmhFMnltNUVoUmYyTWRubzRtN2lyaFA1STdlLUpNMDBhWHgtMWdWSmNheXlndjIzM3EwRTExbTFCWHR6c2F5dV9nb2RoU2pxclI1RFJtejd2c3RTZ2lGWXJocW9aYlRQMENvOUpvUHQ0eUVLRE0zUThwWS1KQXQ4VHNOMDJyaFpLdHlKWVRJNWtNV1BFRHNrV29odVFNd3VEUXMwWVNaNHEtN19vRW83REJUbXMzYy1yWnJMcTVVWFZsV0RfU0p1R0trN2hyS0lLejhjeG5zSTZn?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold prices updated today, December 6th, surged dramatically over the weekend, concerns about the survival of Bitcoin lead investors to bet on an upward trend. - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQeWM2Sk9jSkV6c2UwYjNGaHlIaXRZQVNydU44cmloQkRhSzc0ZEQtWDliWE9Wc1ZVSEtlUHlqOUE3T0pMelNWUTJTcVdsOW1ZY0lfTm9lN2tIM203MF8wQUJZR3Z3OUEyNkhKczMwQkcyeG16NmpxbU8ybFh5NldRbm9od0QxRkFoSmlwN2RQLUI2OFBoY2ZkQXlKY243UVFXdHhEUFdBTS13N1dUbVBSR1JfMWUxZWdXdWc2Zm0yYkV3MWhDbDhFTnpWR3hQbjdZS1MzYldvZmRWR1pVMXRQM3FDaldjTVBvbHYydXk2ZlJzVDVXMDRSZTY2YkE?oc=5",
    "s": 1
   }
  ]
