@@ -1,57 +1,57 @@
 {
- "generated": "2026-12-08T21:46+02:00",
- "base_date": "2026-12-08",
- "base_price": 4910,
- "target_date": "2026-12-09",
- "estimate": 4935,
- "low": 4841,
- "high": 5028,
- "change_pct": 0.5,
+ "generated": "2026-12-10T00:45+02:00",
+ "base_date": "2026-12-10",
+ "base_price": 4988,
+ "target_date": "2026-12-11",
+ "estimate": 5014,
+ "low": 4923,
+ "high": 5105,
+ "change_pct": 0.53,
  "direction": "Up",
- "trend_pct_per_day": 0.46,
- "news_tone": 0.45,
- "news_up": 8,
- "news_down": 3,
+ "trend_pct_per_day": 0.75,
+ "news_tone": 0.25,
+ "news_up": 10,
+ "news_down": 6,
  "news_total": 40,
  "headlines": [
+  {
+   "title": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUlNGNURudXhTYWhiUzVXRXZ5YXVtMFhYVmNiREJRUkgwaGNkVjJNNUE5WG1UMEdPNUszSWtpNkZjZFVMdmR3OWlYeUFxbkxLa1ZsdzBJR1daQUFoNUkxVTJLS3hPRnJsUThMdUZCVHl3Y2hTTnA2aDk2cXNoYllPQWVzbGd1VXlvUTJkV2lvNHU3cVN0Z2xwektPeGlVZjRPRzU1UFVNMUU1U25ZYkpmUEJ3QUpyUFRZY01VU2w0eVp2enYzc25OSzFfbG9qMFd3dVNmbHpER2xCT2tRY2N6UFpEZEFJN1hKSk4xUms3VFVoZ2FWVHBBRWp6Y2trbzVTdXlubVUwQmNxb2c?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold gains as dollar takes a breather, investors await Fed verdict - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+   "s": 2
+  },
+  {
+   "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU1nOGRFU2NQRDNQZHdVRE1ERl9xSVVsQkpwZFQzYTBSdWJNM1N2SEkwU0pFX3lhSFFGUmtmdmNUaFoxVG40VE01NG9rVTIwTlZIeDBvQnpYZnItcVBJRWI5M3lOVjAyNHRPRi1DRVZrbmJQbFYtSEExU1VSOGpRYzE5elE5QkhzTGxjeFlrbWlLZ3lKNGpac25sRUVCRl9NdVBadDlGUzlJWEZ3SS1wSWEzNVRHUUs1?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold climbs toward $3,800 as Fed rate decision takes center stage - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVQ2NGpHSmpFQWE3dmNQU1FuelRJeXR3MFhPZFNYczZWVHB1LWk2TjBRWXVDalFvLTF3TkVhWEgyT0RSSks3OGNrUG93SXh0dXdzT3RBTVhsTzdlVk5sVFptTzNwZVZtMzVmbk5oRDNQbjAxazdsYmRpV195S2hlMEdkMkpNSGxCeWFJYm1vVGthcjlHampaVE9qVDBYajM5dk1rVWY4V1otdzRhbVE?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold (XAU/USD) Price Forecast: Bullish Momentum Faces Key Test - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQjJvRUNUbUktOWEyVUFBQklSRVItVG92TVpJaVBQSkxfNlZlSEZtdDloUC1xMHl2QmFTb2kyeVd6NHhNQkJTcUREZGxTUUl6Q3E4MF9XdWYxRWhsbzNkUDRZbmZOMUhDZEFSaHBYTXdKdkdoMW9UY19TZWs0aERQcGdOSE5iUjNIV0lZNk9oMnZKZDUxdFZoS0drUHA5cWJ5SjBpaUZIUFItb2dwUnNB?oc=5",
+   "s": 1
+  },
   {
    "title": "Gold price today, Tuesday, December 8, 2026: Gold prices open lower ahead of Fed meeting later today - Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUkZVNWpxNGpLV0tnb3Y0b25vc2lIMEpydGJtd2tSUnFteHp4eEFMMjZQeDhHZy1FcnZkazVsVkFMZ0R2S2J3dXV3MEN6c1ZHN2hkNGppdVlhWUxndmlWYmYyUkgxNDhFcWlqMUJPWEJ6NUdRd0hjWmg0V21uQmlpaGVVUU1hbWNzeVM1bWZGa1BXMzVveVJBVTNULVEyNTVQUExKNlVYbVo0UkpIVVFyMXRqQ1p5a0JTYlJGYjkxZTZWU05XaldQMWg2UFg1N2lwY1J1MW5WNEE2TmMtZ3JtcEl1bHJSbWFSYzVFMm5hZmhaV1N0dW5oSW1SUVV0bXNwSVE?oc=5",
    "s": -1
   },
   {
-   "title": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter? - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
-   "s": 1
+   "title": "Gold (XAUUSD), Silver, Platinum Forecast – Gold Gains Ground As Traders Prepare For Fed Decision - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWGdCU0dHOGtzVDZQaFRhSEpLVmM4TWhxYklnR1JyMnYxS2U1T0g4NFlUWWxzaGhMS0xSTkhNMEJvb0JqemZjakN4VUo2WXdUeVZXNFhLR3BZdzZNTXRSbVFBT29pWGVNRnh1OGQ3V0FwUHF2MGNxTVBHSlNtdDgyVkJPM3JOcmJfSWs1V3J0RVUwQjNQaFNPOUQ3eUxudkE1SEFhRHpCc2FxazVXODZXWTd1Zm91bUl2bFU3WjdDdEhXbHR2MW5xMzhSM0dNOElSbU1fNVZPUXc?oc=5",
+   "s": 2
   },
   {
-   "title": "Gold Technical Outlook: XAU/USD Rebounds 10%—Rally Faces Key Resistance Ahead of Fed - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUng1U09kNFl5N3lmNkp6X1RGY1p2ZlNTSFlSd2NQakVCNmY3WE4tTXhRdlZ2Wm8tOExkQlhhRnpwVmdrOUxwX1JYZzd5bkx3dnpEN3VxWWR0X0VQbUpEblJYc1A1OTQ3WlVBUC1Ydmd3NHlTaU5Pc09yTkN1dUJZSTR4bm5VRldvNS1UZ1FZeGw5ckp2c2NUSkNBUTFFcXZmYUIxQ2ktRWNhNGdGT2RUX1E5WGNhZlpEYmdDWjFsMHBJYm11dTNMeGNZMzB2X29sdFdFb3IzN2w2cmx6TV82NXhsOERvUdIB5gFBVV95cUxPUng1U09kNFl5N3lmNkp6X1RGY1p2ZlNTSFlSd2NQakVCNmY3WE4tTXhRdlZ2Wm8tOExkQlhhRnpwVmdrOUxwX1JYZzd5bkx3dnpEN3VxWWR0X0VQbUpEblJYc1A1OTQ3WlVBUC1Ydmd3NHlTaU5Pc09yTkN1dUJZSTR4bm5VRldvNS1UZ1FZeGw5ckp2c2NUSkNBUTFFcXZmYUIxQ2ktRWNhNGdGT2RUX1E5WGNhZlpEYmdDWjFsMHBJYm11dTNMeGNZMzB2X29sdFdFb3IzN2w2cmx6TV82NXhsOERvUQ?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold Price Forecast: XAU/USD stalls below $3,800 within a near-term bullish structure - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUW5TWmZ3eWkwWDNiWV9vZ3Jwd2c0QjB1WE1XOG5jajMzbWJPa01rMG5fTGdkd2RoMDg2WUJFb3ExU2c4d2hiVVRkWGZfOVo5Y0hKcGFLc0hzQ0VkVGZzVU9CbDZTVURpNXdvLV9BVk5YNGJJMGdadzJlQU5pSUxpaktZZk5DWlV3LUdCQ242d1hORnZxOXBSalZ1UVRCVWtkYjFDR1QtV0dKa0FMOXVNdFRMZ0ZncWd0dklzWUNOdmlnZl85?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold, silver slip ahead of Fed as productivity gains ease labor-cost pressures - Kitco AM Report - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcC1JNFByOG5Wa2FCYXJEYTZkLVpIaDNIODFaVTRJMFFZYWdpal9qbmo5YW5SMFJJVzhMa3Z3LXN3Y1NLa2NOLTJjZjV0eVlwU2RwY2hKYzBjOTlTR3ZsU0k1RXJteVE1Tl9sRENLdElBanhwcFRJVmp4c1R6Ujl2cXJRcUJfYkRDV3llcUdPNjRDcEhoUjU4R3ZzeEVkVXNVMVJaMGp4bTktTGlJU3NIanE2UF9nVHZM?oc=5",
-   "s": 1
-  },
-  {
-   "title": "$3,800 caps XAU/USD while near-term structure remains bullish: Gold Price Forecast - www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRTZOMEFDY3c0Q2V4MURyNGctRGFmTEgwd1VIR0k5ZTBzV2tsUFplbTAwakNWWk5yVFowQVFHSFZtdURYYm5MaFAwWkd6WnpIMWJLdl8yQXhfRXBvZHZLVzlpbjVrWGYzd0tXdTlUZ2dnR0lpUTlvOFBsX1pkVVZsQmtzTGlJcW85ZHJZbktyYXNqYkZWM2lWY3l0VU8yME9CelQwRjNZRkdxLTFScjV0YU1XMlMyeFhsVHRaT3pqRlhGczMxQ1doSnV3TzZhWVp5VENmVS1rTkpsVjIzbTNOalJHVzQ?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight – Heraeus - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXVjcG5xRTlRbEJ4b0w5cGswRzhaQXhGdkNpUE1nRE43bUkyWGdPLV9ROTJpVndLbGl1TUVUMFpReVVkc2NZMEg2REc2ak9VdDdDeFViMzlmeWZPdnNSdWFISnBNd3lzRTlPeFZBSldJRHNyQThCUGdMNWo4Uk9ISzJoSkRlaUhfZE5IY2l1SmR5VmZ6bW9fVU9oOFg0MEdxYjRQOXZtSmY0Z21hVUtjTjJDaVFEQVE?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold (XAU/USD) Price Forecast: Bullish Reversal Opens Path Toward Recovery - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW81RDJveVJuYXk2UU5SZUphd2YweVpxLWVYdmg5Vjl4d3RGM3NiWlNlNE5WNVNmT0ljSXV1ZVcwNnY2WXd4MDNTRldrMnRTUlM4cWJqUi1JOVZIbEE4TzFOMENRbXJnLXItWm01VGhYSjd5UkZhNlBKMXZMYjVIT3ZwSzM0OEFmNE1aaU5TR0d5M2lXQThFY0huVzM2cnRkTF9pLWtKR0ZPeVFRX1FYSjNKMnl2RVdmUEFhMzdHSQ?oc=5",
+   "title": "Wall Street Sees Higher Gold Prices in 2027 — But Sees More Pain First - U.S. Gold Bureau",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91TFN4N2JGTmhDV3dETmdiTF82WnlrUV9YeXFKZUUxelVTOXgtNlBLSnM0dFI0NFcyT2dNY3VzcmtuRnRseTdHS1l6cThKV01tZElPaFBjSHhVRjdFRURlZ2RZMWtaZw?oc=5",
    "s": 1
   }
  ]
