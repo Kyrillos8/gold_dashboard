@@ -1,38 +1,38 @@
 {
- "generated": "2026-12-11T02:40+02:00",
- "base_date": "2026-12-11",
- "base_price": 4787,
- "target_date": "2026-12-12",
- "estimate": 4774,
- "low": 4676,
- "high": 4871,
- "change_pct": -0.27,
- "direction": "Down",
- "trend_pct_per_day": -0.04,
- "news_tone": -0.43,
- "news_up": 4,
+ "generated": "2026-12-12T02:48+02:00",
+ "base_date": "2026-12-12",
+ "base_price": 4880,
+ "target_date": "2026-12-13",
+ "estimate": 4872,
+ "low": 4787,
+ "high": 4958,
+ "change_pct": -0.15,
+ "direction": "Flat",
+ "trend_pct_per_day": -0.1,
+ "news_tone": -0.18,
+ "news_up": 7,
  "news_down": 10,
  "news_total": 40,
  "headlines": [
   {
+   "title": "Gold Price Short-term Outlook: XAU/USD Recovery on the Line After Post-Fed Selloff - www.stonex.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeGtyVEt3WmYzM0tzaHl6TUJFcEZSZHhZR1c0Q2RBcXd6ek0tOW5lRFpWYV8tcHdXbEs4RUg2UFlLZUh2MXJhRV9RLU5sVTQwS1l2T0JRR2FlT1lRck5TNndZOUxUbXlraFZKdGZTenI1aGVQckRDTHVwRjVHOFNjeFVyTFNkRTFhV2VyNl9QRk55ZFVxMVpUOFUxdjA5dE5lRnhyS2ppNnhWbktPTmc1bXBqX0ZGZEhOaEJCUzhZVVQ4LVFkU2U1aw?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold Price Forecast – A Brief Pullback Before Heading Higher - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX09CR0ZPRHZUVWczSWszU3BPRzIyVGlaT1lLWFVudS1SRTRDMXJUTTVxYmZKci05WXdvS0pXTW9kU2FrY3ZEZTBhUmxIaFRvVk1rN25vQkYyaWxlUDlwbkdycHlsNnptLXc5WGFTUG4xR3lGVXRSR0RSWHlSUXRRcTZtbXM4dnNzX2t6M0JTWTdKTG5iMFhRaklrWUZ1bkZZTGo4TlpiaW5MbTV2NXc?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcEktanJ3ZDRHc2RVUmxaT0tENkZ4cVJOa1JOQ3VpaWp3dEp6VGdabjdhTDZSUFh2RlFGSGZobHp3czdCa013a09qSWZQYnQ0eV9yaTVpVE9CU3dWM285SzNXbk13SVRaTTRYYnVEb1U3Q1g2TEhqTHVVeWNlWWc0T0NraFNUd0VocVhIaENwNTZaREhsYWRMUm0yTWtOZEs1QUNKaEFXQ1ZhaGtvbDFxOTR2R0RyRktWeGNFRVNNZXA3enpnWEtwbzE1NS1uN0xGZXlEbFdFWjVDREVvU2xSUW93ZTVoYWpmTzZ2UEdRZXoyWDVTUk1CcmlBeVMydGRMTFpqZTVHWUhmUXlOajJEX3o0MkhqV0tZQmdfY0xoSkZ5UWFp?oc=5",
+   "s": -1
+  },
+  {
    "title": "Gold set for biggest intraday drop in over one month as Fed outlook weighs - Reuters",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
    "s": -1
-  },
-  {
-   "title": "Gold price set for biggest intraday drop in over two weeks as Fed outlook weighs - Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0d6U3ZUUC14R0c2emdLOTF2bVZVSmlhLXc5RkV2emtZXzBPRUY2cDZFZ2tINS1iMG5XTWs1UjVwWEZmREFvXzMzOUJ5dTdBSzVQWTJXVG05cV9pQTRIX2FwbGZ6VmVGN0VfVVRYRER2QTE2QUhXbXVUejA0WnRQc1dqdWdvUWI1WE5zOHpjekRjR1ZuU0lYRzM5ZzBGU19nWkp1cGQ2Y1JDOVox?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold prices fall 1.7% as Fed rate hike: Gold futures and ETF outlook - Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONEU2ZVE2MGRGWDZxSmdSWWt1SFllUFRuMmtfZGtNcGdPYWZrbDZKa2dpUVNPOFRhZnlCZ1pERVRPeGxSTUsxZ3pWQzM0LTN2LXZLcnA5U2Fnd0Z0VFUzaFhHem1DWXMzSjZ1VjEyZWpsYjRjSV9jUnBHMktNUHE2WjAtdVFpaHJBWVN6SjRCSQ?oc=5",
-   "s": -2
-  },
-  {
-   "title": "Gold Price Forecast: Higher Fed Rate Projections Threaten Rallies - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHlMaUk0aU5vZnBCOC1OX0NmR05BVkVSbDNzNVZCM0dpTktrbGh3VC01RGlIamJrcWNjWXdPSDFNdTJSQ05LSy1rNVpmMUZFZ2MwU1oxM3EzMTU3NnZuTUttTllaMG82SkY4Wjg4ZzJvWTgybVR1QzlkNGFPS3Vxd2dwRk1sVi1nOWhXdlpyNTI5UkQzOHU5UF9vX3JCVE9NNjROdFJwOWNHdDJJNnNkN1lralVrdw?oc=5",
-   "s": 1
   },
   {
    "title": "Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC",
@@ -40,19 +40,19 @@
    "s": -1
   },
   {
-   "title": "Gold falls below $3,800, silver tumbles as Fed signals more rate hikes - Kitco AM Report - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnlLYU51X1NSZnJoQ2Nnak9VWFQ4QktxQzFIVUN2aDNGRVZKY05DNmYwcUU3a2Q1NFlBNk95R0dCaEdJRlJRdXVOaVE5N1NDWHlIbXpCaTdEUjRPbnBCUFowQ0dpVDVtR1Vpd2xQSlJJM2RsNVBzSmNxekNiR2YxY09oMFJ2OG9UbzJseVA5WU5PU0hHUndkbjczWHdMajdZeG9saXdiX0ZOTGxXSUlWdWo1ZDJxcnJxSzh3?oc=5",
-   "s": -4
+   "title": "Gold Price Forecast: I Remain Bearish as Dollar Strength Caps Gains - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczZrc3lIOUNXNmUxMUNoRkVyT3ZRMmNHSGRFdS02djZ4cGxadVZfRjdrLXQ4QTFCbnlWZU83ZVZfYngzV25aNkNXNTZfSEswN3JqdmVaSW5GMEhrazF1Smk2VXI2emlNRGhPdmVvZmZnb3ZVcHNScWR2am9UTmYwYUVLdG84X1ZFMmxBVjJFQkZCS0hmbElFeVRtLXVrRE1iOVU2cFp1NHZYLTZhRzk4OHhHVGkzbVZ2dFBj?oc=5",
+   "s": 1
   },
   {
-   "title": "Gold prices today, Thursday, December 10, 2026: Gold prices open at highest point since Nov. 17 following Fed rate hike - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQkFUWEl1S2NuZGd1bVJ0YTFnQjItUkM1X3FtUkdYTGx2aTZKOUpzcEFuMGpmZFB6VjlDVTV5MDZoSlFhcml1UXZVSkZSdE5KRVJHdUtwRlJyeHJhb0szWVA3OFZRYktvT040R0M3RXFYYXphTjNpd1dmRzBLZzl5UFBndUl0WC1JVVBIcXROb3NOVXMzbFNlS2ZqS1V4Tm1TY1IzOE1YQWZKbGxndnlQR3lZQjB4SmpqRjNqQU80dmNiRVRrd0txaUpqaWRSbjl6TUdYYWkxQmNYa2VDTXh4bEI3QmkxR1JSQXZJN3oxWU9RSHBTQ292QkdaX0lmellLdm1ua1I3QVY0X2diN3RHMUpqUGR5MHNWRmc?oc=5",
-   "s": -1
+   "title": "Gold (XAU/USD) Price Forecast: Bullish Recovery Faces Critical Resistance - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjQ3ZmlFM0NSM2FpMHJlbTVvTXY5RHRqbDByNmlsRHNmWTN6Mkk2cWZTaE00QnAxd2UtU2t3dXk5Nk1DUll0aU5aR2hJaFl2T2hzSDJ0ZGxxS2F5MGFDaGViTkVZTWN3cUJxTWpPbFR1and4UUFUdmxKNHZlMzlZS29YdWFDYjhHYmxEaUIwV2l2OUptSC1BdUUwVVlIZ1NQbXNFVS1qeGpoZVI2OEo0OURuaDBfcHBmaXhqS2pB?oc=5",
+   "s": 1
   },
   {
-   "title": "Gold falls as Fed signals higher-rate outlook, CPI data in focus - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdWo3czROSGJvTFgyOG5ZeWFsZTQ4TG8zVHdFeENEZ1BxSDFfQXFsUjVZWEI4dVV3WVVoT0U4dGpnOG52cXowRnM2OGNZZFZJNzlCdEU2alhlV195VFZ6SVZKd0poUl9rY1NKYS1SUjJscjR4cW1kWlljbmJBTEgtYWFveEE2NWVUdk1DZmxkSW12cW5sMkhDWlF3SUIyaEp4NDVQUERKQzZIQk1M?oc=5",
-   "s": -1
+   "title": "Gold Price Forecast: Higher Fed Rate Projections Threaten Rallies - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHlMaUk0aU5vZnBCOC1OX0NmR05BVkVSbDNzNVZCM0dpTktrbGh3VC01RGlIamJrcWNjWXdPSDFNdTJSQ05LSy1rNVpmMUZFZ2MwU1oxM3EzMTU3NnZuTUttTllaMG82SkY4Wjg4ZzJvWTgybVR1QzlkNGFPS3Vxd2dwRk1sVi1nOWhXdlpyNTI5UkQzOHU5UF9vX3JCVE9NNjROdFJwOWNHdDJJNnNkN1lralVrdw?oc=5",
+   "s": 1
   }
  ]
 }
