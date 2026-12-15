@@ -1,28 +1,48 @@
 {
- "generated": "2026-12-14T01:07+02:00",
- "base_date": "2026-12-14",
- "base_price": 4880,
- "target_date": "2026-12-15",
- "estimate": 4871,
- "low": 4785,
- "high": 4957,
- "change_pct": -0.18,
+ "generated": "2026-12-15T06:02+02:00",
+ "base_date": "2026-12-15",
+ "base_price": 4833,
+ "target_date": "2026-12-16",
+ "estimate": 4825,
+ "low": 4749,
+ "high": 4901,
+ "change_pct": -0.17,
  "direction": "Flat",
- "trend_pct_per_day": -0.26,
- "news_tone": -0.09,
+ "trend_pct_per_day": -0.34,
+ "news_tone": 0.0,
  "news_up": 5,
- "news_down": 6,
+ "news_down": 5,
  "news_total": 40,
  "headlines": [
   {
-   "title": "Gold Price Outlook 2027: Can Central-Bank Demand Fuel Another Rally? - FX News Group",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa2IyU2xibkk3d1R4VUYwMkpreElYdkdTQ2luRFJ6VTMxZXg2bVlrQUdTVlBJTW41UzNtcUtJenBQMXRHbzZ1YkxMa1VsdWtzM2hYdjYzZVA0cldfZXdkZlYyTmxYMzNXeVZGeGh0NW5tZGd6ZnljaEllZE5MeldoU3VCX1dHYnAwc2FEQnhjZnlUc1BDblRLbjZ4OHUtT1RrU0pTc2c5aHBUYjVIWDNIS21PNDFhVlE?oc=5",
+   "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA) - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUXJqeU4yZVd3U1dINGtXdmJoaEQxaC1XMkY3emc2S1pmRG82bzJ1VWYyYllKZGlOcUNwTXJldzdUeVBzUGk5c2lTalRfWHpRcURoazZMdDRxdkZnb3FPdjFJZzZuM0J6MlE2SGRlOXZMeG1PVDF3Qm4td25LVnhrY2g1Tk00TkFtaGczeFU0OFgtc3EtSU9WaWRMbHFqQ3NuamtPZ0ZvUGp3Sl9uU2dxbmhjdk12Z1JLZ0djVS1FSXM3RTFjQ29rMkZPUkw2X0p0UGZabg?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold Price Outlook: Could Another Pullback Come Before the Next Rally? - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1dMQnlOVFZZVDNzSFlNa0pzQlBDM1hTSFQzc0NjaS1IUTMyY2h2bVd4TnY4SE5HSklMeVVJamw1aWRVeVdOX2M3a3VPay1keXpUSS1lc3RlVVlJOHN0aDNRektselNMcnEyNUhRSWNHdHVuWXluQ3QzRDQ0Q1ljdGlwZ2sxWENRRHhEREtYYTgzVGE2RXNNZl9YTUNSTk9uanVhdzIzYjNwNlotc0NDY1p2MA?oc=5",
    "s": 1
   },
   {
-   "title": "Gold price outlook for 2027: Can the precious metal recover after a 16% decline? - Emirates 24|7",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLWpqaXdfbDNxUTNyZjJRRUwzMHgzR2dyY1pfRkUtMGZvWnRlR3R3SUJVUzhadnAzZ2luQ3dlUG1fd3MxdlpCajEyek9fXzIxbWY0MzhPQzNpcEI1QVlubDRLakdOMGdsR1l0WWlEbk1IWjAwVzdPNXZwX003eU9GVVdnVkw2UFBMX0VxY3luSjBEOWsydXVaQmRJcnBlZFR6SEIyRC1HeTdzbk9rM3pvMnpEWU9XQTJCY1RB0gHWAUFVX3lxTE1pc2JiX0VTUnllSFhEbHZZOXBTY2c1SHpTTFR5UUZwWlVuMm5RdlYtS05fSXhucEpYMUIxSXJBbkdOcGg5dGFnZEpwWkxkZlFVNm8tUUJEbXNoaXZ6cURjVXhkNjhmN2dfa3lWdjFMd0dxWUFHaGdKUEJaQnZ1VlM1TWhEX2NtbTV1U3gyT0ZCblc4Z3lmcDRpRFZiaXZ6MTJ2LWdrWGNmMklmVXVwM0pMdmRyTGpINXpnSGc1WjNRWHNqT01kNE8yakNscGM0d0lXdktBZXc?oc=5",
+   "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes - Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
+   "s": -2
+  },
+  {
+   "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
    "s": -1
+  },
+  {
+   "title": "Gold could gain as Fed rate bets shift again, gold and silver ETFs increase despite price weakness – Heraeus - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS18tYnlUZ1FNU01fZ0llZWxxbXBDSWhwTG5wYVFsYlVIOGE3ZEhQRFN6dzN3QWtuanIzUHFsaDdfRHB6V3Y4Sm1xS2ZEbDhfNUxBcHFiY19jaExPOXhXOVkyb3l5Q0pnWVJnbG9xWGctODRUZ3dURV9Wd1dOWlVhOWd2ekZFTG5LRHhwVTJma2dlVkdZTnhVcVBtYk1pdU5vNy1IZVdjSllhMElTLVNBeVlLV3RfOTZ0?oc=5",
+   "s": 1
   },
   {
    "title": "Gold price prediction: 24K gold in India may average ₹1.38 lakh in 2027 and rise to ₹1.74 lakh by 2030 - Livemint",
@@ -30,29 +50,9 @@
    "s": 1
   },
   {
-   "title": "Gold price forecast 2027: How stronger dollar, US Fed rates, geopolitical risks and inflation could shape your returns - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcVRIQ3c0Z3pabXVuVEtTLW10cHR2Q1dvV045Um9sZDREUVNXWHRUMFNLRDVodlVISFRBb0lROTY3bDN3ZkxYaXF1OU5hcm9zbGxZYW94Z3ZzOC1tZDNhMXNsLTdCajBidmRpVFh1eXZQVWJvX3ktMjlRWms2ZHlEWV84bnpzSWdrQjNnM2tFTHRXcUZJSjR0RldoaHkya190SnVxX1FOaVRSMWJJeWRWTDRBdWJXdkxYT2Y2T3ZHQUVOZXhnUzg2SjV1aDhPeUt2X2xscjdwUktRUlRBRlFUQkEwdlhkdzAyYTl4a1Zjb0JGeEdaY1p3dWl1SDA3ZTNjT3poWEprdVdlQmU5eEFNSdIBlgJBVV95cUxPZEgzOENpUGM3enUxVnIyaFBTbE9Yck5DYXRMdU1KN2t3d2lHRFhRUDdJdGVFV2hCSFBLTnN4OThLUzhrZ0JLU2NLTWpqTzFoWlRHYnZpakV2Mjl1WjhDMmhkMkJERnRyTEs2UUw0YW95STRpRWVjY2xwc25NQk1pVG43TElmX2dVRG5xUzBiamsyTTBocnJieHl3TnJQV0JuRExBZFZUMERTYm1qZHlEZVM0dkpsakh4dkc5UW5nUnpMWXNuTGpVbEdoWlBDaGpFTkpsM0wxZHNhNm1mZlcwZzhGLW9lUl90dkY2VXlPVWFkaHFFM3VDeWJaZlpGbHJXQXBFUDlmRlNnb2VTRm96QjNrS1phdw?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - FOREX.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ3kyTDloUUNVM0FWRGtmcjZtZE55WHZUcW8tb1J6REJkcGZMVWpoMV9rSjBMcF9mOG02bWlGLWFmX3lPVUxldzZHMUN1b2d5TkVtaVpJbjBqT3pjR0hUTGs0S29fa2drTjdwNVJsWE92XzJfRHpIX0J0dGU3bzBsX1RmM1FzXzBiOEl1T2F4RXI3R3FsVE03LVkyME5CUnppMjlwZ2ZncUtDdw?oc=5",
+   "title": "Fed's Hawkish Signals Weigh on Gold; Analysts Split on Near-Term Outlook but Still Bullish Long-Term - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ZDBWeWpMbWs1ZXpYejFaUkU5SDg1bzZqNHpyUkNuLU9UcWtDdkFIZ2JmbUp5V0VucEVmOHg1SkJTOFFDX2xCMHhRYUtSbUE4X25vWUt0MDRFVUtuSzJZUm9LLW93N0I2aUFBb1VMT2V6WDNZY3c?oc=5",
    "s": 1
-  },
-  {
-   "title": "Gold price outlook for 2027: Revealing the recovery scenario after the sharp decline. - Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2ZDcm15VnNrVUEtbVpfRmNFSkdxU2FkQzhJd0R1VEIybWx6RU4yNVJNRVl5dnZaSjhGUlZpVUpnSk5wenZMWlo0QXpXMmlYRzE4cDV0QWJHcDVKRlZ6dVlyVk9ETkpTY2NpTzRRblllM0M0elVEamhYbXhvSTRkVlhocVN0d0NKZmxSV0lKNVdkcHU5Y2hpNzgzQQ?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold and silver hit key downside targets, but prices may fall further: Key support levels investors should watch - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNFppNDJsbktVRlVxcG5wci11UXVnaTdlMWFkekFuQkYwNXFIY19pTC05OEt4bG9scFVEODZSNjNtbnR4R3RtQktHdlJvTl9fazRDRmd4aDAyRGlwV1laWV81R0g5d01Da0FrdE9HbDVlNkdaWmtCT3JYMW9OVHFtZWw0eGZIYUw4VnEtLW1ZemlmQmpGNzdJYUpMc1lHOTluN09oa1VyQjF3YUl5dGRrYnVyendpX1Z4MHlyS3V0U0dxWE5TQlJ6UFZ2R1ppa2x5LW9GVGxJbFFLT19BQmRNckpXTlJJUWNvV241bGNhNzd2dk0yWXBKLUVaaGUxUHhFLWpRSG91VGo4d9IBjwJBVV95cUxNTVBiTWVyYW1TVFNlN0RxYVRXX3o2ZEFsX0tIamtnOGtGbXMyTTQwS0dkOWRKUzBfRk1fVm54dW1faC0yWFpYZ0RJMXRibmFGSlVVSEtnNjdndkFNdXR3Z2lXcjdaYTh1NmNSV0Nzc0VzOVpWT0xKeVMydW5xNlNGNUZIc3RJUE5BRXBUdC1fdFd4NEluOXhkanN2NG5hUHA4a0xtZ2s0QkxsSmxndG8zZmNJalE3ZnpoZXB3T01weHRmaXU3T3doc0JxejVOMUs0UHJVYTdXcmJwaHBzcWw5bHFKdUZReTlsVS1QeXdud2V6S3VQQWp5S1Rfdjd4cUZEZEcxaTdzQkNoVXJwdDFr?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold Price Forecast: PPI Inflation Will Test Recovery Towards $4,000 after the CPI Selloff - FXLeaders",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQczM2c2VXOFlBZEwtQVBNRy1zNHF0anRyZ21uM3k0VDVRQ3RuUFhjcURsdHMtTEhlZWI1TWtKdlpuampvUlpER0FoNGNfOExrM2l6Ujh6T0I4Z243UmN4WU9FazduSXlybG9rMW9DaHU1UTVpekFURzdTN0FYVTdVN3IxeUUzZ1piaktzM0Ita1lvdzVkUmtvXzBYcnJWNTc4M2pIclExRHhXR0ZYejdabE5MWVJRMWZaLWJzMmsxaDM5T2JKU2NZTXln?oc=5",
-   "s": -1
   }
  ]
 }
