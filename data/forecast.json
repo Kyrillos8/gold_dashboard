@@ -1,57 +1,57 @@
 {
- "generated": "2026-12-16T20:22+02:00",
- "base_date": "2026-12-16",
- "base_price": 4826,
- "target_date": "2026-12-17",
- "estimate": 4807,
- "low": 4736,
- "high": 4877,
- "change_pct": -0.4,
+ "generated": "2026-12-17T16:37+02:00",
+ "base_date": "2026-12-17",
+ "base_price": 4793,
+ "target_date": "2026-12-18",
+ "estimate": 4772,
+ "low": 4703,
+ "high": 4842,
+ "change_pct": -0.43,
  "direction": "Down",
- "trend_pct_per_day": -0.34,
- "news_tone": -0.38,
- "news_up": 4,
- "news_down": 9,
+ "trend_pct_per_day": -0.55,
+ "news_tone": -0.26,
+ "news_up": 10,
+ "news_down": 17,
  "news_total": 40,
  "headlines": [
+  {
+   "title": "Gold gains as dollar weakens; Fed rate concerns linger - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+   "s": 2
+  },
+  {
+   "title": "Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQazZaOWNJQzYzVFg2M3U1b1p1RkRIRXV5WWVwY1luR1BxbDV2SlpPNUN0Ujl1Z1R5WFFkd2NFaUljYWV0NExXeUJSd3dFSUlybjhjUXR5Z0Q1c083eGtMQnpXQ3I1UGNYYkcwX3NubllNMW5fOXV2YXpSeFktUGhhWTBydWNIaUVHRmpaS042dC1fdEpNaUlacEliTmIxZy1VaWFz?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzZzR0tpS0JSSkk0cmpDR3Qwc0lFS09IWENhS2FNLUxvVzhiRXo2WDhvdU9sRVZQbjNXZ2lTYTlXRnNsenBxWTIxTm5rMFNYcFRVbjA2eFVjdmsxRzdrdDVnb3VUX0ZaMUQ4SGtYQ0lsNThZT3JDeS13bWxOZElSbFIwNnBhRmRJdUowbzkzcV8xS0hod2hiS0NHWmVwdklUMk9IQ21yVy1JR29ZYkZza3JSNUlBUQ?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold Prices Rise As Dollar Dips From Recent Highs - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbHNtVHlqT0FKQlNuRGlnTjhTS1VLVHJfMElXc3ROS0hZeXdQSFBWWFE2anNlTXZ3QU50aHY0R0NYQ0JJNHZBd0ZpNU1fSDVwY09Bc040ZnFOT3RSRDdRVGdzZDN4THQ3NUFGcnJRbWRYNFlpdnpmaVQ0S3V6UQ?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold rises as dollar weakens amid Fed rate concerns - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbElyS29yelNaZHI3cFd5TERNU3FNenpLT3IyQWE3MUtUQkV0blViaUM5bk8xaG1yZzdwT1FrSEZQSExlc2VrUlBNNDRvMW9hTFNWYnZWRTNTZGI2SldNVF9GTGMyUG1xS0ZzNzBBOWZqN3hjSWFZajlWaUhCcl9CQVRCeldkQQ?oc=5",
+   "s": 2
+  },
   {
    "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
    "s": 1
   },
   {
-   "title": "Gold price today drops: Check what to expect ahead of Christmas-New Year holiday - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObUQzdTJwYkJiNm9xUWZYUkROMmFnSVVoSG81Z3E0Yk9fSnBzZzJBLWhFTHlpbC1BUERwYk1GbV9rUHVha1dXMGdIaVJfVEF2UFBNNHY1bW1zMXNIZ1k1X0djUE9Nb3BRbU1uSmhhMUFfaHI2b3NZdGpDNWI1aUZhdHlVbGE5MEpJMnlTa0M4MmVjR2RjNjZtRFBhSGVpNjY0MVNSYUJtaG9rQ1lPcWVodFlEUng0OVo0QnM5UGxHbUNQVWRBemJNZGxtRXI0SE5EYVQ5MWx1TGdWTWxiNmtnZURB0gHnAUFVX3lxTE82Q3oyNkNiUC1aQ2puV1RGMGh3WkNGN2dkQ2tXUHVJeGZ0THZKMElNLU05b3pUaDdKeDZHR0EyTGdrTy1HbDVUNHV3QnNjZ2VQQW82ZS1iUjgwUkRkUVBmb1FfTHdxUjE1Nkt4QTh6ZExQTk1sTW0zbDBuSXRyTTIyOHZnd1B3MTllQmdBTlFPWW5lZlpOS2lDV3lScHc4dVhOUHlacHhpaTZzQnBBWHZKQlhTVHdoaDJXWmVtdW1XWW9RT0I1THRreHl0Q2NmTnFudkJVems1TGxRNDY2XzZIcmdyYlBqaw?oc=5",
-   "s": -2
+   "title": "Gold ticks higher amid softer dollar, equity-market rally - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2RRdG9HMVZtd0FTRThybWVhNzFWaEl1QzgzYXFjbzZiUWV5MGtEaVBwRFlpQzl6WUxQQ2hJYmtLemZHeU9LYlVNSWNpbGt5X2JRc0RZd29RVVVXdDVuWGNxNlJjSXJISDRSZXRhd2FJeWl1TDd3bUlYYUs4endla0lqYmRuN1pxalNqN0MybEFyWFp0RW52Zi1wQVpiVzNod3VoN3QwVDduNWlLaHZqVEU3aGtPTFExVDVBekwyRHJhdw?oc=5",
+   "s": 2
   },
   {
-   "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold price today, Tuesday, December 15, 2026: Gold slides back to early-December prices - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUVJTlZnNkNfcU05WVdfYlE5RXZINWVXVkhWYk1PSGk1eHpONkhHQmgwZ0tFSEc3NFlpSXBUME5JeG04d2JTSUw0WE9HeVF5c0RrZnNNamtjM0F2N1NYTGpJUGxlb2VscGhCZG1GU1M5S3VpU2cxRnhaZ3M4ZnRndElFVF9BSWNEc2dWcXgzWm9pNHlLRzgwQllXNlhGVkxwZVlYSTY0c0tXMzZpSU1jTzBOS2tmUTdRMWRQbVppdUtuZ1dNQnJUXzg1NWVJdWUwTHRnRDl6N3o2NU1XMS1sd3dXVHJ5d1ltMFQ2bmRQeDk?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-   "s": 3
-  },
-  {
-   "title": "Gold (XAU/USD) Price Forecast: Bearish Wedge Breakdown Puts Recovery at Risk - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0NFc01ud0t5LVFza19ZUFQ0d1BXWHJqM1hZd05fV1VTZXo4cmFRdnVvZ05LYmlUNVZmWENLTDgwa09FQTdzSE1Td1Z6QWljNkVCSUMzWkRNYmdrOV94Z2w3OWo4RkZaaUFOYTlmWkt0LTUtVFhiOGlCb0U0TVF5RnVoZ0F0a2doSGdSaGhzTWw3elpHNkZ1d1Q5dEhDVW92REpJLTVtNm5DdU1qNld5UG51VTVRMDdnWXpweW1LN085dw?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
+   "title": "Gold and Silver Fall as Dollar Strength and Fed Hike Bets Weigh - GoldSilver",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOEVCOXpRNDdRdlRlZXU1SVpPazNVTnJhUGEyYXZ3d3pVLWhOV1hNNXMzc2o1RmV3emRwc0hyeFkyYWhxME9ac055YUxvamVUU2c4cFllUHYzcy1iSEZkdHhyZldta1FNQTIwMmI1ZVdNYzJFUjJrRjQxSE9McWVHUXF3VmRhd0F2NXFMUTB6WTlsNC1YSEE?oc=5",
    "s": -1
   }
  ]
