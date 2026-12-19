@@ -35,6 +35,12 @@ details summary{cursor:pointer;font-size:14px;color:var(--muted)}
 #fc-news a{color:var(--fg)} #fc-news li{font-size:13px}
 #chart svg{direction:ltr}
 .axis text{fill:var(--muted)} .axis path,.axis line{stroke:var(--line)}
+.hero{border:2px solid var(--gold)}
+.hero h2{font-size:19px}
+.hero #fc-est{font-size:42px;color:var(--gold)}
+.live{font-size:13px;margin-top:6px;color:var(--muted)}
+.live .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-inline-end:6px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.3}}
 .num{direction:ltr;unicode-bidi:isolate}
 td.num{white-space:nowrap}
 </style>
@@ -42,14 +48,8 @@ td.num{white-space:nowrap}
 <body>
 <main>
  <div class="top"><div class="lang"><button id="b-en" type="button">English</button><button id="b-ar" type="button">العربية</button></div></div>
- <header><h1 data-t="title"></h1><div class="sub" id="updated"></div></header>
- <div class="kpis">
-  <div class="card"><div class="lab" data-t="latest"></div><div class="big num" id="now">—</div></div>
-  <div class="card"><div class="lab" data-t="avg90"></div><div class="big num" id="avg">—</div></div>
-  <div class="card"><div class="lab" data-t="vsavg"></div><div class="big num" id="diff">—</div></div>
-  <div class="card"><div class="lab" data-t="signal"></div><div class="sig" id="sig">—</div></div>
- </div>
- <div class="card fc">
+ <header><h1 data-t="title"></h1><div class="sub" id="updated"></div><div class="live" id="live"></div></header>
+ <div class="card fc hero">
   <h2><span data-t="tomorrow"></span> <span class="lab" id="fc-date"></span></h2>
   <div class="fc-row">
    <div><div class="lab" data-t="est"></div><div class="big num" id="fc-est">—</div><div class="lab" id="fc-chg"></div></div>
@@ -59,6 +59,12 @@ td.num{white-space:nowrap}
   </div>
   <details><summary data-t="headlines"></summary><ul id="fc-news"></ul></details>
   <div class="lab" style="margin-top:8px" data-t="fcnote"></div>
+ </div>
+ <div class="kpis">
+  <div class="card"><div class="lab" data-t="latest"></div><div class="big num" id="now">—</div></div>
+  <div class="card"><div class="lab" data-t="avg90"></div><div class="big num" id="avg">—</div></div>
+  <div class="card"><div class="lab" data-t="vsavg"></div><div class="big num" id="diff">—</div></div>
+  <div class="card"><div class="lab" data-t="signal"></div><div class="sig" id="sig">—</div></div>
  </div>
  <div class="card"><h2 data-t="history"></h2><div id="chart"></div><div class="tip" id="tip"></div></div>
  <div class="card"><h2 data-t="how"></h2><ul>
@@ -72,7 +78,7 @@ td.num{white-space:nowrap}
 <script>
 const T={
  en:{title:'18K Gold Buying Dashboard',sub:d=>`Egypt · EGP per gram · last update ${d}`,loading:'Egypt · EGP per gram · loading…',loadfail:'Could not load price data',
-  latest:'Latest 18K price / gram',avg90:'Average (last 90 days)',vsavg:'Latest vs average',signal:'Buy signal',
+  latest:'18K price / gram now',liveOn:t=>`Live market price · updated ${t} · refreshes every minute`,liveOff:'Live price unavailable, showing last saved price',fromLive:'Based on the live price',avg90:'Average (last 90 days)',vsavg:'Latest vs average',signal:'Buy signal',
   good:'Good time to buy',fair:'Fair price',exp:'Expensive, wait',
   tomorrow:"Tomorrow's estimate",forD:d=>'· for '+d,est:'Estimated 18K / gram',range:'Likely range',tone:'News tone (last 2 days)',acc:'Past estimates accuracy',
   chg:(p,b,dir)=>`${p} vs ${b} (${dir})`,Up:'Up',Down:'Down',Flat:'Flat',
@@ -85,7 +91,7 @@ const T={
   r3a:'Expensive, consider waiting',r3b:': 3%+ above the average.',r4:"Workmanship (المصنعية) and stamp fees aren't included, so compare shops.",
   log:'Price log',date:'Date',egpg:'EGP / gram',note:'Note',egp:'EGP',noteTr:n=>n},
  ar:{title:'لوحة شراء الذهب عيار 18',sub:d=>`مصر · جنيه للجرام · آخر تحديث ${d}`,loading:'مصر · جنيه للجرام · جارٍ التحميل…',loadfail:'تعذّر تحميل بيانات الأسعار',
-  latest:'آخر سعر لجرام عيار 18',avg90:'المتوسط (آخر 90 يومًا)',vsavg:'آخر سعر مقابل المتوسط',signal:'إشارة الشراء',
+  latest:'سعر جرام عيار 18 الآن',liveOn:t=>`سعر السوق المباشر · آخر تحديث ${t} · يتجدد كل دقيقة`,liveOff:'السعر المباشر غير متاح، يُعرض آخر سعر محفوظ',fromLive:'محسوب على السعر المباشر',avg90:'المتوسط (آخر 90 يومًا)',vsavg:'آخر سعر مقابل المتوسط',signal:'إشارة الشراء',
   good:'وقت مناسب للشراء',fair:'سعر عادل',exp:'مرتفع، انتظر',
   tomorrow:'توقع سعر الغد',forD:d=>'· ليوم '+d,est:'السعر المتوقع لجرام عيار 18',range:'النطاق المحتمل',tone:'اتجاه الأخبار (آخر يومين)',acc:'دقة التوقعات السابقة',
   chg:(p,b,dir)=>`${p} مقارنة بـ ${b} (${dir})`,Up:'صعود',Down:'هبوط',Flat:'ثبات',
@@ -104,7 +110,7 @@ let lang='en';try{lang=localStorage.getItem('lang')==='ar'?'ar':'en'}catch(e){}
 const $=id=>document.getElementById(id);
 const fmt=n=>Math.round(n).toLocaleString('en-US');
 const DATA='data/';
-let rows=[],avg=null,last=null,fc=null,hist=null,failed=false,fcFailed=false;
+let live=null,liveErr=false,rows=[],avg=null,last=null,fc=null,hist=null,failed=false,fcFailed=false;
 
 function render(){
  const t=T[lang];
@@ -113,9 +119,13 @@ function render(){
  $('b-en').className=lang==='en'?'on':'';$('b-ar').className=lang==='ar'?'on':'';
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t[el.dataset.t]);
  $('updated').textContent=failed?t.loadfail:last?t.sub(last.date):t.loading;
+ const lv=$('live');
+ if(live){lv.innerHTML='<span class="dot"></span>';lv.append(t.liveOn(live.at.toLocaleTimeString(lang==='ar'?'ar-EG':'en-GB',{hour:'2-digit',minute:'2-digit'})))}
+ else lv.textContent=liveErr?t.liveOff:'';
+ const cur=live?live.v:(last?last.v:null);
  if(last){
-  const diff=(last.v-avg)/avg*100;
-  $('now').textContent=fmt(last.v);$('avg').textContent=fmt(avg);
+  const diff=(cur-avg)/avg*100;
+  $('now').textContent=fmt(cur);$('avg').textContent=fmt(avg);
   $('diff').textContent=(diff>0?'+':'')+diff.toFixed(1)+'%';
   const s=$('sig');
   if(diff<=-3){s.textContent=t.good;s.style.color='var(--ok)'}
@@ -127,10 +137,11 @@ function render(){
  }
  if(fc){
   $('fc-date').textContent=t.forD(fc.target_date);
-  $('fc-est').textContent=fmt(fc.estimate);
-  const c=$('fc-chg');c.textContent=t.chg(`${fc.change_pct>0?'+':''}${fc.change_pct}%`,fmt(fc.base_price),t[fc.direction]||fc.direction);
+  const base=live?live.v:fc.base_price,k=base/fc.base_price;
+  $('fc-est').textContent=fmt(fc.estimate*k);
+  const c=$('fc-chg');c.textContent=t.chg(`${fc.change_pct>0?'+':''}${fc.change_pct}%`,fmt(base),t[fc.direction]||fc.direction)+(live?' · '+t.fromLive:'');
   c.style.color=fc.direction==='Up'?'var(--bad)':fc.direction==='Down'?'var(--ok)':'var(--muted)';
-  $('fc-range').textContent=`${fmt(fc.low)} – ${fmt(fc.high)}`;
+  $('fc-range').textContent=`${fmt(fc.low*k)} – ${fmt(fc.high*k)}`;
   $('fc-tone').textContent=fc.news_tone>0.15?t.bull:fc.news_tone<-0.15?t.bear:t.mixed;
   $('fc-tone2').textContent=t.tone2(fc.news_up,fc.news_down,fc.news_total);
   const ul=$('fc-news');ul.innerHTML='';
@@ -160,6 +171,16 @@ d3.csv(DATA+'prices.csv?'+Date.now()).then(data=>{
 }).catch(()=>{failed=true;render()});
 fetch(DATA+'forecast.json?'+Date.now()).then(r=>r.json()).then(f=>{fc=f;render();return d3.csv(DATA+'forecasts.csv?'+Date.now())})
  .then(h=>{hist=h;render()}).catch(()=>{fcFailed=!fc;render()});
+async function getLive(){
+ try{
+  const [g,x]=await Promise.all([fetch('https://api.gold-api.com/price/XAU',{cache:'no-store'}).then(r=>r.json()),fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json())]);
+  const v=+g.price/31.1035*0.75*+x.rates.EGP;
+  if(!(v>1000&&v<50000))throw 0;
+  live={v,at:new Date()};liveErr=false;
+ }catch(e){liveErr=true}
+ render();
+}
+getLive();setInterval(getLive,60000);
 window.addEventListener('resize',()=>{if(rows.length)draw()});
 render();
 
