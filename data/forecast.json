@@ -1,58 +1,58 @@
 {
- "generated": "2026-12-23T17:11+02:00",
- "base_date": "2026-12-23",
- "base_price": 4642,
- "target_date": "2026-12-24",
- "estimate": 4624,
- "low": 4562,
- "high": 4685,
- "change_pct": -0.4,
- "direction": "Down",
- "trend_pct_per_day": -0.55,
- "news_tone": -0.2,
- "news_up": 4,
- "news_down": 6,
+ "generated": "2026-12-24T17:06+02:00",
+ "base_date": "2026-12-24",
+ "base_price": 4735,
+ "target_date": "2026-12-25",
+ "estimate": 4742,
+ "low": 4678,
+ "high": 4806,
+ "change_pct": 0.15,
+ "direction": "Flat",
+ "trend_pct_per_day": -0.17,
+ "news_tone": 0.38,
+ "news_up": 9,
+ "news_down": 4,
  "news_total": 40,
  "headlines": [
+  {
+   "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold price prediction for 2027: Bullion rate jumps ahead of Christmas, check latest precious metal outlook - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVVlZNVhmbTVIU3VWU2JQczNlYzZILXZHbDEwN2R0YVFZV2ZfbHpnYzkwQURjWVJFcjdYMFNuQW1CbHB3bU9QWThDdGJkNzJXRW9uV0QxNXNNYThkQ182OGc4bFBQU0NhWGVfN1lyQTltTnIzLUNpZnlVeHYweEdvcjNFZmswTGl0b3hFZFdOdWNQV1M5VXNTVW9XTDM2cGtQQXBjNFAyOXYxeTUycjhSSVpPVzFIZ05ibXpxbk5sSkxvOFlfc08yaVREcGktNkd5UlZydzVpcnhVWWs2cUhOaTZVYkFhNmJiNlo4ZDFOb2hLMWtJUGtHbk9aN3cwVGZiOWFSNDVOWmpPaFg5SWhqemx0VENOZ9IBmwJBVV95cUxNc0lXbDhlNElUSWdmYW5rcXdLOUJzZDZTRnRoWGNyUmtlUHFqVVZJN1htNEFGMkxOeDNUNTZoOTRrUnBCOV9JSDBYQ2dfN2t0SUg1aUhGdDNSRGdPV3pCUEw5N284Vl90eFNLOFJyWVZ1Q3BpVEt3ZlBGQmlLdHV1QVRzMGNqV2FkbDZtVklROC1BS1FWOHlUbVB4Tmh4c1E2Qm40d29OYThxcU9mbEtxZHQ3OVhKZkp2UDUwRkNJajNxd0JsOUduSlhpRlNuNXJybnFtQzh6WlpyZExISnBIcU9VTXpzVHBfM1hpLWJQcjdvUXE1M0d1WkhBVUtkUDZtSHJudjE5NnQtSWM3UTBqdjJsYjNSTGc1QXZv?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott’s McIntyre - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcGVWeUw1OWhfNzFPMHYybjlhcFNrQmo2TkEzeEtpNjMyeXFwRFI2RmRNMzU0cUd6VnZpdC0tbUxzSGJ1RjVycmpRTXNITW41dk5HV2VadEdkbnRMSDVKWklsOVZQMlBma2UyNXlUQk1KOXJhbWt1V1pCRFNncFhiWWRXM2lDcVBzTzNURVRrMU56N3VDdUg5d1h0ZWc5LUNiUW5maTNWM1JobWtQOVNQWTRuM2pSeGoxTVcwRg?oc=5",
+   "s": 1
+  },
+  {
+   "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
+   "s": 2
+  },
   {
    "title": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge - CryptoRank",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUdNY1A4RGxlSHM0cWRJVTJJRVF1NHUzOWY3UExnV1VnWTg2cHptYjB1R3Z2M1JSS3lweUcycEx3LUlsZVRCa0VlbF9ObkxzZ2EtUVBpOFpxRGo0STJOSGlKcXhRRGM2MHFHZzRRSTBXWUNHVjBvMWxockRxYnFkRHExRVhQUHp6MGlObnF0Uk1TRW1kNkdkanREVjd1RW11cEE?oc=5",
    "s": -1
   },
   {
-   "title": "When Will We Favor Gold Again? - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DTnEwNlZJTnViZ1doclA2YVN2MXJHRHdWc0FHNG5PNTBwUnp0amZkajgyNXNRTTVSd1ZncVVZT2FUbTJheHFTbER5Wkp4eHkxTlQ2VzFOeVA1UFVPZnhwV2loN3ZRVHhYU2RydWJDQlFHTUUzNEhLWW9n?oc=5",
+   "title": "Gold price prediction: Will gold drop to Rs 1.18 lakh & silver hit Rs 1.26 lakh? Check outlook on Decembe - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPd21kWnlvTExoa1ZvZjhhLTVYLVB2N3RnWGw4WUNxQkFaUG1teE1UQWhYbklzbjJDRzB3RDNCOHN2TkpZWExrbkFLMk1IcWZWblVmS0UwQmhpa0xsQWhXUUhTbUo5aU96ZHlFUlVsNTdDYjdYZHMxb0h6em9WMzZIMjM3QnZGQ215X1NRdUg5LUNHN1ZJYjNaRmpEc1lwU0JzVXZlX0JNUDMxOXBSS2hONENIOWdVTTBvdVdIWlQ2UjJtLW56UkdGNnZtMnhQQ2lTWGdXNDRVblZaN3dlTEhPWXZ6V1BqWFJlSzF2ckJGdUdPR0h0MUtoSWVsd1ZXdjFDYXpkVVhneUx0SVpXVE1mSzJPdk5RUEktWndCYXdwNlZpUXNoZHRFcDdMWUd0Mlg2NFdZa2JzdHZId9IBvwJBVV95cUxQTEEtY3dqQnFhU2YyNmtRZ0tPdHFoVG5oWkhtNDVSRU56dklNQ0dsblMtLVNxSXZhbEJiUzRzY2tacnZIb2tjcDNoaUJielNxNW9vZ0J6RGtNMl93VjFPMVJaOVYwVDhyMl9ZbHJhcmt5NE1GSzROT1FzYzhGWm90eTBHU3dfdVk2TVZjeGlXTncyM3paS1hQcFVvNVc2NkZKZ2Y4by1kT3FXa01aV3RZaUlIdVdVYmZ3ellWdnRGcEEwMHNEY3BxTVRfVjNtUXZaU2JwOWRnUGtHQy02LU9RM280NnVfcUR1ZDI3OGpxRUFGOVBZaFBSWU5vbEp6YWFGRVVSUVFSMTluMGpUUVhVMjh2UlpCeTJGZkw4Mm44ODlEb1F4M2ZqVWt6d1BPTjdUbWp3dC05QktZOXc3STdF?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Gold News: Spot Gold Buyers Return, but Firm Yields Test the Rally - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdkJsUWp6ZWVTNHJvN09mVmRPQ3d5enQ2ejJJMW1TNGNjTUZzbWRQUUI5aGd4eWJlTlBZVUx0M25rSTBOUXhadWJLX1FGd3FZM1hPbHl5TnpUel9NeFVxcC0xeUN6R293UWcySTRSRlRuX1Z5Q2FTOUhVMFJYY0R1M0VUZ1N6Zkx2VHExSXNqVEtrN29aR0JiVXVZRk0tRmMtdGNNREVFVXZlZkEta1JjRmJTSGcxdw?oc=5",
    "s": 1
   },
   {
-   "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold? - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold price prediction today: Will gold fall more? Check December 22, 2026 outlook - The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxObkJqTlV6M2NNR19Ca1hMSWVzM2cyc0wxV1NPbUxKX1VySVJXN2FJNUM4amE4ZTdJZGk1V2lHeS1XM0xFb01OZ3Rid2xfQ3hxOTJVcWY4YU9wNEhqUlozcGFod053Y3RDTnVfbnhLU1JMemVkaXM2b094ZFlKd25FQUllTk9uWWt6OThyNFhYSnBUbGM4MEhPZlUxT0F6bW50WFlBZ0JHNmhCaENFZkZNLWRMZTNYelBIWFZmdkx6cWpneHh5UmlwRTUzZFVwdzYyUWU0aEE2djl5eF93VEQ5Uk9qaXR5djRVM0lMSmlJOU1YS2dfRk8xQ0VtV3MwQ3FIRTJwNFZlX044YWszcTY0VE9acUFlUUMtN244bWN1Um1nZll4TG9wVDBRNzB5UdIBswJBVV95cUxQWE5SWW4xLW9Tc2NGQXlYWUladUl2bzk4dVVacko5dFBkUDBXeFg1UTYwQlh2c2QtOFdoWFFTOW1PUG5Za2NwcGQyZUNWckhhakZUaHJON0JiZnZOcG1RelRvcThSa0xQT1VuQjZnaDltSXRkVE9DSmJlNGhjNGF1RHN6cG03bkhfWTg0Y05fZHNJRWNDUVNVamRhQS1Xa0I3ZXQzRXJQaHRHRDR3NHMxemc0SU5GTXNpZEdQNEQ4MG95VmFzanpZSjU2WjREWHFBYnRjRlRFQVQ3dDFWNHdaQnlVRmNkVlpVX0RLT21Qd0Z3ZXduSldYSFpSM0VTeW1HalZLTG80cWtJRjNUblQ4X3EzNTZiTXAxVGdpSHY2TXA4NHAxQ0dONUFqd3hCUDJfZUMw?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Gold price outlook 2027: Rangebound baseline or 20% surge? Here's what WGC predicts for investors next year - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPQ2xUNFNSQ0lDaTJBaGt5dG5LS3AyRTZZVFpPLVk0d1l5Y05PN0J1UUZLWXpLOXIxSjdQUmNoOXc0YnlVZV94MXFIZmxmakFJNVNVbzVsSHo2VDFTU2hnRUVXeHZvemJJanF6dUZEY0FraWluUkQtRnVhUXFpazhaaEI2djFrM2pxa2dfckZwYXNNb3NISTBXV1FaWG9uVHQzdmltRGN5RFlSRnNNcEhRSG5XUjY1dzRqM1hsdDRBekp3emtqbHJwWmxwdE5BeVFlcm9MSWo2cnJwWnd0aGI4czJMQnhfUEpVcW9UWVM2NnNoNFdTcnpOLTY4Z9IBgAJBVV95cUxPWlJnNlVKZEd4ZC0zREVHS0puXy1XTDktV2l3ZUxyNUNiNTlZUWMybnhmNjFDLUNhUlF0anF1Z1NvS3FjY2hFOWFhWmNNVVRZWnREdmRQTkN4aEswVTVnd09UeGFVb2ZpM09Xckp2VVhQU1pDNUROUXdOV2VpY2diUXNwRU9LZi1RaThSUDBIakhLcl9hZzlBU1VVaklibW1XbHlzc3VwaXdLTVNESEh1UHNpbk1obFNnclZlNzMwQXV4N3c1NUJ2RWR0N1hpdlRhVnFfYVRXNXgwVERJcUd1eXNsSndlWldpRlZBc1c0VElxN2RUbHdxclJlT2xUdzdR?oc=5",
+   "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach? - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTVpCQkRvQ2RHdmtKVmFTNjBoX1pXUUY3YWU5bkpZamtPamJBZ00yNE9DZDczRWkzZUU1MlV3bnVSMFRyUWNYMlZfaS1Nd2Q4bDhsc0tCdHRqdnZpM3BXMzFjUTQ1RmtHdG81QXdYbUtVX194aV8wZ3poMkNRMEJ1Vmt5SjFsLXREMEdOSVEzbzN5d1JqRGxENGxLLVJqWllQZlo0SHg0X1V4eTA2U19SZy13TTJOLTk0c1N3ZkNlb1FvNXc2SW9JTlAxb21FNDJ4Nk9tamo2TjY5Q3pwUWI0bFZxQ3lRSlYyWnBoOFdhUE5Obk0zdC1IZtIB_gFBVV95cUxQWkJoNFc0WG52T3JkYzFKYTFmaTFYSXdDYmYxSGlUUERFbmYtZ19JSWJMblJEeHpGQnduY1B2WElpMU9VdXl6ZkZpeTJrbUtPZTN2U05vb0JjNHU4NFVxR1JXal82eFhMbVhnTUU4UmFvTXplMThHbFoyYkZ2RGQxVmVBRjJ0YW5GYndZYnR0QjlYRHVtQU0yVXJZeHUzbl8tSHdDYWxsX25kZUdkRWFFQVM2YkRnazR5cXlEYzBnYjJKLXZIaG9MVXd3eE54SmVwcjVkM1RKZlBzZl9ldjZqbk1pYlhOQVJHQnJzX042VTE2aDN0dW1udUZlbXNuQQ?oc=5",
    "s": 1
-  },
-  {
-   "title": "Gold Outlook for 2027: Another Record High, or a Crash? - PANews",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xWXl3YklWd3pUdmdTbFBLNUNobVIybUFpOUE4anZSTURVRGl0Z2ZHTkFseGFadm9FTzBOcW44TGNTMVZ6cHlXT2R3WkJkc3hXTFJpenpUR0xWWVUzd0JRc2UwSEVBOUsyRndkTHR3T3dGdXpqSnpSU2VpQ2FFeWc?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge - Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWpPc1RGcExuYTBncllFUm1lU0c5UzY3dDlyZDNUOWtPRk5qYXNDUGFWaVBTVmp1RWZNVG51ZGNnVFNhaFZBd3RJYUhUV2hCOC1tLVZXVzA5NVpsSTRmQXNmaE9CMXBqVmFGalg3Z28zaWJRZkZBN0pQSU9Fb25jcTQ4djZ1RUY0aGlvZTYzek9QTVpO?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Silver And Gold May Have Much Further To Fall In 2027 (NYSEARCA:GLD) - Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY29YaWI1cjN2UDcwQWMzSHREdGxDNml1Mm9tNFFFbDZzZjZpR0loZmk4YzgxMWYxWXhYZmlpRFFRTm1QU09NWmNuLUR6emU4RlFERG1FZklwQXZUUFVIVTdmLVNvcEVTbjVmVUhub1VJX2pWWm44aEI0OUhyVDRUUXJDZXNvNExFMWF6a1RiTVJIUmtOSTFuX0ZR?oc=5",
-   "s": -1
   }
  ]
 }
