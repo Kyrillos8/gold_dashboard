@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-26T16:26+02:00",
- "base_date": "2026-12-26",
+ "generated": "2026-12-27T16:47+02:00",
+ "base_date": "2026-12-27",
  "base_price": 4725,
- "target_date": "2026-12-27",
- "estimate": 4723,
- "low": 4667,
- "high": 4780,
- "change_pct": -0.04,
+ "target_date": "2026-12-28",
+ "estimate": 4719,
+ "low": 4663,
+ "high": 4776,
+ "change_pct": -0.12,
  "direction": "Flat",
  "trend_pct_per_day": -0.15,
- "news_tone": 0.06,
- "news_up": 9,
- "news_down": 8,
+ "news_tone": -0.08,
+ "news_up": 6,
+ "news_down": 7,
  "news_total": 40,
  "headlines": [
   {
@@ -20,19 +20,19 @@
    "s": -1
   },
   {
+   "title": "Gold price forecast 2027: A 32% rally would still leave gold below its record - investingLive",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5",
+   "s": 1
+  },
+  {
    "title": "Gold Price Forecast 2027: More Downside Risk Before the Next Rally - FXEmpire",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEdLejBDdl94dXhSX2VYenlTQnk4dVMtdUhrRFREV19ia2FIWFNvVnM3X0RnSWNuR3h6R2hMQ05Ha2RlRnQtYnZacHo1WkFlVlBSVUxZUmxLdVJqaWtnSWdoRTVyb1E3a2s0Vng3WEdfMnU2b1ZwQVV4cmxEeUhhRXY0cDJnVjNsa1VJMFc0Yml5LXpMM1hPakJUa0d4Tm82OHNEM0V5U0R0eWFvUkk2c2hLR0ViT0k?oc=5",
    "s": 1
   },
   {
-   "title": "Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening? - Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RqRDQtYjhUU21QMlZaUEV4bnNqV0FOc3RmT0kyZU0yZ2xfMmJqVUpYZzVJLW5kNXpYeGk2cGM3YmlEcjRwQ2pmYkM5WTJSWVVWd2VMMkl3RXFYdFZOc05sTV9EN3gzY3lmZUZqdENRdXA1RXFydlUwVlhyZkQyRW04dmRRTEh5bmt3N1BKQWZvV1J2ZUpyWUNGd2ZxQ09maUY4UFdJbTc3eVZKZEs0?oc=5",
-   "s": -1
-  },
-  {
-   "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets - Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
-   "s": -1
+   "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends - Livemint",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXloN3UzWGs3UnJscVRpV2FEWkFpNFc3bHpFYTNJaEZJQzN4TkRhQXRPYU4wWUhKWXhPMHRzcThZQUVTUFhVNGVNVzBxbWdESXJuOUlUa2NmdldzNjFYaG9xSDlYdmY5Q3lFQkRBenJQbGNocWtZdjJkTWliS29OMEZscmNocEpEQk9FOXo2MnAweW9PMWFLeU15QlVqWTFVZHVHdzI1YVV4NUZhanJOay1QaG9pc3pTUXZkckRHekFJWm1XTW52UFMyNjVuV252SmM4VVlRVVk4MEZtc2s1MFZ0MW5KcTZKZURwRWh5a0RqLTZMWjRad0pEVjVyVjRRVk5PTUhkb0dyczjSAZACQVVfeXFMT3VjWU5LLXZHbmh3a0Vqc1AyQTBRbDVJOWI5R3l1bDhVVXo4MHJfUy1WZFdkMW11VmV4RHpHLWVTZ0tYSC1JU3lfV0E5UzdoSy1xVXE2VHcySlRReUJnX3NtWWQxR3VPTGZuS2YyZkhjLTk4YU1zOExpeC1PeU14X2Y4cUN1cENyRWlYN25sZmdwcFZFSDNvZ0dyVFFEckU1X3hSM29uVkt6SzVzeEhKMEJ1eFVRYTRGNHRWY1BhMGJ2NjlCV2RyMkE4OGRrVXBSYkU5NmxBaGFRSW9XcnJOdHdyd25Dc0xvcmI2cU5KX1EzeGpnbTJrWjJrdmRySXhUVXdyTHdIUFJGa1ZzU19MS2s?oc=5",
+   "s": 2
   },
   {
    "title": "Gold Forecast: Dollar Strength Challenges XAU/USD Once Again - www.stonex.com",
@@ -40,18 +40,18 @@
    "s": 1
   },
   {
-   "title": "Gold (XAU/USD) Price Forecast: Bearish Trend Faces Key Resistance Test - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzlFVGZDdDc2c1AtS2ppNzEzNGpjampRWUxQU2R0Q18yX1NfVnRLZE95Z0dMN2JUZDhQMTBZS0ZyYkttVzJfd3FGTmJlQkRlNFdmU01vU25oU2dLMUlxcDhZT1VuVVVsLTlFNDBCUjhIc2pneGRONGw3VnpnNlgwVW9QbEdzYWQ4V0dzcVZaR1FYeVZXQklCY3R1WnZIYzluaHhrdFZQQ25zbjhsbEhBaDRGa25WTmxEeEE?oc=5",
+   "title": "Gold to bounce back in 2027 after record selloff: FT survey - Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjY3LTVJTml3S3BrcmhEM0N2T1B2QUFvYmlTdTBoUkpUb0lnM3UxaGdWeU0zdTl5R3FianNCbGNNZy1YVV8yNGFjQjNfeUdlT0RvbG1Xek0zdDFyTG5UTW1Wa19KaUJMd1lBc3hydTd0RS1sNVhMMGZLem81MzE4a3BuMzFvMUZlM2V4NGdSQQ?oc=5",
    "s": -1
   },
   {
-   "title": "Gold price prediction for 2027: Bullion rate jumps ahead of Christmas, check latest precious metal outlook - The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVVlZNVhmbTVIU3VWU2JQczNlYzZILXZHbDEwN2R0YVFZV2ZfbHpnYzkwQURjWVJFcjdYMFNuQW1CbHB3bU9QWThDdGJkNzJXRW9uV0QxNXNNYThkQ182OGc4bFBQU0NhWGVfN1lyQTltTnIzLUNpZnlVeHYweEdvcjNFZmswTGl0b3hFZFdOdWNQV1M5VXNTVW9XTDM2cGtQQXBjNFAyOXYxeTUycjhSSVpPVzFIZ05ibXpxbk5sSkxvOFlfc08yaVREcGktNkd5UlZydzVpcnhVWWs2cUhOaTZVYkFhNmJiNlo4ZDFOb2hLMWtJUGtHbk9aN3cwVGZiOWFSNDVOWmpPaFg5SWhqemx0VENOZ9IBmwJBVV95cUxNc0lXbDhlNElUSWdmYW5rcXdLOUJzZDZTRnRoWGNyUmtlUHFqVVZJN1htNEFGMkxOeDNUNTZoOTRrUnBCOV9JSDBYQ2dfN2t0SUg1aUhGdDNSRGdPV3pCUEw5N284Vl90eFNLOFJyWVZ1Q3BpVEt3ZlBGQmlLdHV1QVRzMGNqV2FkbDZtVklROC1BS1FWOHlUbVB4Tmh4c1E2Qm40d29OYThxcU9mbEtxZHQ3OVhKZkp2UDUwRkNJajNxd0JsOUduSlhpRlNuNXJybnFtQzh6WlpyZExISnBIcU9VTXpzVHBfM1hpLWJQcjdvUXE1M0d1WkhBVUtkUDZtSHJudjE5NnQtSWM3UTBqdjJsYjNSTGc1QXZv?oc=5",
-   "s": 1
+   "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - Coinpaper",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2syNHFzTjdLN0Z1SE0zOFhvUVBPQVdqVDRZX09zZFI1c1VVZEtmblVtZ0tERjFtSHVUUER3T2swU043dDQzWExtam5MVFRMY2hCcjBKZFNlUjViRlpmU3RkUGFBY3RxcW9tSkplakNnX3ZXMXZzUVQ1b3JwLXQzNTFuWjBKU1RfSVp5YTAtTHZaZGVZaTRUZm5mUUVsbnhfOGl1dWxjX3BIZU0?oc=5",
+   "s": -1
   },
   {
-   "title": "Could Gold Fall Below $3,100 in 2027? World Gold Council Outlines the Risks - CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTFWZ2hLNW96b0hqNnFBZXZlb0RWUnRFWm5xOV81czl6cjY1eXM0VE02V2NTZmdpUnkwSTZlNmpDUzB2LXFWX3lFLWF1cmJDUHNIMlExN1pLVVFwaDJGcEVJendJMWs0RmlKeWFWeDE5enNuUElyNVluc0tybURHV1NLamRlT3NNc0JpdDJrOW5iZEw4RXQwQUIyU2V6OHNTdWliUGxwUGhJZ0FTRkNkWg?oc=5",
+   "title": "Gold Price Prediction: Investors Pour $3.5B Into Gold ETFs Despite 2026 Selloff - CryptoRank",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU0hKVlNFSmZPV2Z1SlVfU2VVU3Zmb0xHeWh1eEdVR3lUeXVydDRyR25YZkNXUHd0OG5Ebi1kbmVRNktyTmFmX1kzQTNkbV9MNEl1Q0dDR0ZrZm1CeWFGbFFNOUxJTHRCekJHeVdRb2VpaVd1VGxKMnByTGlPSm1LVEtjX1pPdG85QkFWdEdwajNCQm1sTGxzT0JZckdic0QtTTRKTlBXRjRoX1RXTDFsc3lJSmFmbnV2?oc=5",
    "s": -1
   }
  ]
