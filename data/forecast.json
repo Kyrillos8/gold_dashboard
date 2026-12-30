@@ -1,58 +1,58 @@
 {
- "generated": "2026-12-29T17:57+02:00",
- "base_date": "2026-12-29",
- "base_price": 4629,
- "target_date": "2026-12-30",
- "estimate": 4638,
- "low": 4582,
- "high": 4695,
- "change_pct": 0.2,
+ "generated": "2026-12-30T17:33+02:00",
+ "base_date": "2026-12-30",
+ "base_price": 4601,
+ "target_date": "2026-12-31",
+ "estimate": 4592,
+ "low": 4537,
+ "high": 4647,
+ "change_pct": -0.2,
  "direction": "Flat",
- "trend_pct_per_day": -0.19,
- "news_tone": 0.5,
- "news_up": 12,
- "news_down": 4,
+ "trend_pct_per_day": -0.12,
+ "news_tone": -0.23,
+ "news_up": 5,
+ "news_down": 8,
  "news_total": 40,
  "headlines": [
   {
-   "title": "Gold Gives Back Early Gains as Rising Rates Put $3,500 in Focus - FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR3JCcEtMdHZzR2R0Z2M1VnZVVXZaVmVmUXo3RVFhbGQ5dFNQNVphZENrbjczVW0wQlNLbU9MNDhhb1ViaEQ5MUNuYk5TTGdRNGRnbHgtRHdIcXprZkpvSmt3X1BfOWZ3Y09JaW9VR0pZREJxX1ZMS1pJVThmekI5bFNYSlV1NDV2NnZBSXBFOEswY29DUXQxVGN4X0Y5SU5ibTF5OVBTdmRtblUtVW1FN1hn?oc=5",
-   "s": 3
-  },
-  {
-   "title": "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUGJnTkkzeVh2X1FnRVQyR0hOaXhfSlRfTnFYLUdEMnlBSVpGbWwxd3lLZzJXckd5NEVIMUdBcUowbFB1c2h4aHlSelNJV1lDSDZDU21leDlfN0IxaHZoZ2FFMWhjYnlDQkI3TXVaZEpNUldEQUx3R3NTNHIxb1NDU2xfa3lhQkp3SlRUQ2JvLTVsTXFnUGRSN0psUS1fZG1LRV80VGVudmZ3c0cwZFhtR0s5YnNwUDU3RzI1eGMzQURnSU8yUXh5OTdnUmhQbk8tb0czT0RsWmNLVHRUR1JPVVF1bDJIN0pOUEU3T0hOVDlLNTlGNWVrV1ROMmhZSXhpcElKYnNrZnZZd9IBjwJBVV95cUxQVmJRMzBfWE1Xd3J5UUprQ1FEWWh2UzRqNUl0d0l6XzVGaUdBSWJvUE93MW45b3hldmJRSWl5dEhQby1OZWlaTGVVbXZ5dUpjRGhRdFRLLTBqQWdKRlkwSzhPUGpWMVZXekt4R0REdXVYQVA4OGtWby1GN2JsMGVHbC1teW1JTmt2Vm5HVk92c08tX0ZHNmlKb0JHV3gtelJhUGxYRnlacURsVVJ6RGFlNWJldVZRVWk5VUlWWHhmU1JQZ1VCRzRBN2J3MWUyRWFFSHBhTzg0Z0NkS2dCTjJXZVlaenRidHptMk05ZGVyal9Vd3Y3dHRzdGVoZTl1WUFVdnhPWm14bVFTclZtaVpn?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold Price Outlook Hinges on Fed Rates as Spot Slips to $3,621. - CEOWORLD magazine",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3oxcWh3b0NtOWIwNTN1MUdjdjNiQjRYRjBmMldHZ1FKdTR2am1mX0h4RFNodmx0RFN5VEdBN21QUHJNNVA0MXc4V3NXMnBtelZndjNzM2NOb1Jwd001N2lleUlBZU1VbkVsejNQS3BXVXpvSC1hOGRadE02RkpGMzgyeFFyc0tTbG9WaThXZC1EdXpJR0JJUQ?oc=5",
+   "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdE1ncERiQTJjME55RzJxamlkYUxTOGZkUVBFaXpLYk5hdDNpNU9kLTBYelZRT1NSamVuSUF1RmpKU0M0RHU4aVF3QmVqOEJVUzJQQ1V1NFBRb2gyUDRSZGwyZmhFd3ZHazh5OWJrT0Y2cTcwUEc5SUNQMEh0OGlYcml2SnVWTTcwRjRzdllJLUYxUXE4LUlGOXIxLVptbUM5aXFlal9mc1pxV3l3THJkRTg5UEFtQQ?oc=5",
    "s": -1
   },
   {
-   "title": "Gold Prices Rise Ahead of US Federal Reserve Meeting - Fana News -",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT1plWGtyTWhHS01wekNTUjRVRmoxMzZwczY0WGVuOHlNeTRmMmNUclF3clJoSUtTbnlRVmxGd1dyZkJFdUNHeVpfZHFJcTJqTzhMUFJHWHZjVUxyTkNtQ0pFMENkRTFORUlJZW9nRUk5T21ETVgzWi1NU1RTdy0zb0xZWFh1emxzV1V2WmtFUnRjdWZ4?oc=5",
-   "s": 1
+   "title": "Gold price prediction: Bullion rate falls ahead of key US Fed interest rate document, what to expect on Ch - The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOUTV0b3NSNUJYdUNQZjRGaDNMMWtaYU5ESlhWaENmSUh2bnV6MFV0ZFlmaXM0czlhUTh2QjBMd0pEMWR5VzhRX0tIcWdLWmJWYkNyaTBhbFpvSXV3Rjc5VnhCemF5dnRfTGYxc0gxeXFpaG9qS2gwQkx1MDNvZTRTSDh5bFNmVWdMRlRFVVJoQlJZajdmRTl3VkdtSDVoRmQ2YXhfLUo0TXh0RnJVTVAxbFRIMU9hUHVienhubjFJMVVydzBSQmxzQkUteVBNaF9yb244UHhFVzlPRERnOVl6a21NVjZVMkg3YVBVdjV6R2hLLTRFV2pJMERHZGtENTFlT2pybXN1QzhLbkp6bFlkRnZB0gGXAkFVX3lxTE53SGhCdE1XeFJUZktTWFp1NWMxWER0VnJrZEtYRkoyTnZvVnhXenFTTkx5QWRKenVwSWV2WXNydXpfQlB2QWdvb3VMMGJFazM4bV9LdktfR1hsZmdac0FMbWxKUkZwNlA0NV9YYm9ZbFJoR1ZWT1FWaW00TGtNczlpamtPMGJLR01ZdTRkVS03bGkyQURZVVo5am1fQ3Y5bTBTR1d6eVRrYzZVZng4OERYZEZoU29EUW15bVIyWHJKMWZheUFiUTZWTjFyUWVsVHpMNHI3aWhMUzQ4dTFpaFF1eGtZRHJqTFE5RGR0MGk5amlSdzI3WVlsNDVFOFFKemx2N2JzYjRpWGxkYnpOQ1prMF9jQkhSSQ?oc=5",
+   "s": -2
   },
   {
-   "title": "Gold Price Forecast: XAU/USD begins year-end trading on a bearish note - FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPemFXODdqM3R3ZmZxcXFkMzhGN0tOcjllaV9ja1FoZW9FcEpMamJPNk5KR1pWOHZpdlMwcEJpbzQwYklKZ2Y1T2djdWdRc3EtRHA1SnFJNUItWlhER1pUeldsNVJ6VC01SVlXR01SX2tmb1U3T3I2cVczQWphOE5GMFJEekF5OU5NYkdmY2hQMGg0aWo5UmRQVGhZYjVXMDE4bldXZG4weTBNY2tyNmQ4b2FR?oc=5",
+   "title": "Gold price falls to a five-week low ahead of the Fed minutes - Kitco",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXRXZE1La0pvaWt4SjYwcm9teDU3d2xvUGJMNG5GWmhkcWJJM2hMc2FVSFJQNHVucTBOQlE1Ri1QZ1pGUWJKTDRNZVlud05hVGtVem83WVRtd3F5bm1fUW5OSlpjWDRsX2FrLVVNWmRZcVVwX0V0SWJHZnUtUS1vV29BdTdRSlNwZmMwVkZWRlJrcFk?oc=5",
+   "s": -2
+  },
+  {
+   "title": "Gold Could Rise Again In 2027—But Not Until Late In The Year, Analysts Say - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3h4QW1nalFkaUNyMHY4X01wWFZsMUR3U28wbHlybnE5aEpTS3RET1dyX1NwVU1NWGZ0NWJRUUxOc21nQlhuVHJqNHdRS29xVFBXMzlXWlM1cXM5aFpleXNoZXRvRFdOR1A5S0xGVXM5R1ZhWEZNSFNkMU10eTgyYXNManJ6amZIOXVyZGR4WU94dEdSY0g4N285aEx4NHBFLUZ1NXRINzZWYkN6MTZEX0tfNnJKa0VuUW5pY1BNQQ?oc=5",
+   "s": 2
+  },
+  {
+   "title": "Gold Price Forecast: XAU/USD sees a profit-taking pullback ahead of FOMC Minutes - FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUjV1RjFZZkNMM2x3M21UNFQycFpmZWMxYTZUTzFMUXJBMGdCWlVMUkRoNURwckpUVTdRTmRUN0J2UmdnenFxVGY2aWtQMzhlLXVSa0xUeldCNFZyUVZHdHc3ZE1LNXFIT0RTTGs4aXpIT1pieTFSTzJNRHFlTkI2ZlJObXY1NWhIeWZtdEJWTUtNT2tOOEN2eVVtNzBhemQ4QTFpTEhSb0RLdmRpdGhrcVk1bk1nU1dOcXpZUjhpYlhHYl9q?oc=5",
    "s": -1
   },
   {
-   "title": "Gold Prices In Freefall? Emkay Warns Of More Downside As Dollar, Fed Turn Against Bullion - NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQYlBocXNfdXlReGdqT2x6c1dCMlV2NS1lQUNCTmJSdWk1RHFHcHE4R0pTRzloVnBhelRUdkFHSVdaZDh1Yk5qbzRmem5aX2V2aWNuTW5OT3NXc2RmUXhFaTRuVDgtUEp1MFhRb21uNk5FMlN6ODBjaVNqX2JIci0tbkVhUV9DOXFneERFYmY1VXdRY3Y0NzlVaElfaVc3YkdVUmVjcHlwZl9xbW54ZW9haXRVVnNDRzVOMjBOOHlkZWUxRU1VbXZvVXBPNNIB0wFBVV95cUxNTU1faUM0QXJjcDkwUVhDQWhtVV9hX1RCdGU3LTA3dEhYOHZBNEhlVUJhMEtHWEM5dm05aW16eUNXbU9iUFhsdEdwWHlNRFl6SjROdmRHN0VCcktjdDlMTUxpX3ZYWVRfWUxYbjJpVTdRZzhDczY4T0Q4REhGZGMzTDlTU3Q0WW5NbG5MWVJqdWZNVDZJQ1BYNlB4RXpNVmtRYm5Eb3QydFhzd1djUkpBWTIyYnB2YmNhNkV2ZFl3UmdLcU5XZzNkVWZOd3d5alBjLUgw?oc=5",
-   "s": 1
+   "title": "Gold outlook 2027: Will the yellow metal shine brighter or stumble? Key indicators to watch - The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQTnF0VDNwTEJSS2NTWHVoSUVRSFhpSXlSTmFoY2dZbHp1bzdVb2FuLVFTa2MwOUtFcDY0TnlBLU9VNnV6VFI3UWhuZ2pQdzdBQlF5bENzcUc2REhvRGxHUjloam9pWVRLY2VfcXBxbVdJSkMzZjBuTUpOSFhCZ1Jvb0ZmUElJNG9CSjdWcU1QcU9UczFoRkpLTEtKMmxrWk1xZG9uYnFval94MjJaTm5VeHRpOXdIZ2dqZC1aQmxfbF9LdXVsN1NaNUMyVjg4ZjdQclBTV051ZlZuWmc5azBfcmNxaG1JOFpxT2p0T2JjSXFBTGFhclV1N08yak5tdFBYZ01NenhB0gGLAkFVX3lxTE9WWGxHQW51clpMbXZsTmN3S1ozRXBVVTZPNGp6bjRtR3Z5dGplOVhYOVpxdFVBWUVPbnBFc0V2SUM4WEN1bWpUOTlqQ3g1dU1ob0xNc1RaemtLRjJkM0ZNWlFpN0dnRmZ5dlRLeDR3cEduMFVfOG0wRk5fdWcySDRYcEFjaDRCR2E3cnFqanB1WWtfTGVpSkYwZXRsSmlSRW02bDc1ZDNqdWN2TkhYeUltelNjM3ZWLWpKMUtyQlRKd1FidEFpZmpMc3B4UDdSa0NMekpGRGNBTm03UllDTjJlODdOUEljaXRNUi02ZGJKeU1WQVU3UGFRa0hFSE0wdmVvSXMxcmJPdzd3OA?oc=5",
+   "s": -1
   },
   {
-   "title": "Gold price today: Why is bullion rising ahead of Fed minutes? - Invezz",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR3pzMHRrWUlZOWxyZjNwUk9JTzFqRVpYNmJBNWVwakVkd24wMnFCSThKU3pzSW00UW9PQTJmcldpSXdoeTQxUWx4TUtBb3pJUmJnTW94ZU8tZ0s5WFFVR0tBWGhQTWdRWUh0UEVOOEJUSDNVLUJhMjRaZWNkNmd0UkRsaWktVWlCSGc?oc=5",
-   "s": 1
+   "title": "Gold Price Resumes Selloff as Strong Dollar Caps Demand - FXEmpire",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalcxaHVXLVZsdjJhd0dPNFNWcjlQZTRVbnBsa0lJLW9HdElhMVBOTThvRGhYZW1pOW1FM0V5TnUxdTdEWW1iZlRtNmVLclJZWXY2NVVSRFhpYVFCVHN0c09aT0FMWFlkRVcxS0M3SXpWc1E1NlFIblMwNjYyMmRsQUZGR0RFNzIxU0YxdlA2ZERfT3ZkQlg3SGtNWjRqMTBpUEk3cnoyQmN2dw?oc=5",
+   "s": -1
   },
   {
-   "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRF9SUGh3YkJpZDhlWkZHemIzQTkxc2p4ZHRGbGNSclVVQkdwakV6X3R2V3VuNEtaWnNPSTFMOVhXTXRGam5WenVyUXRzYkNja3UwbjVzSUR5UHhUSDJJY1g4dW15ajdQZDdkbm40a0FfbWxPSVA1YnpPSGZMaFk1d2NCT0NtTnFBWDlXYUdzZGFQT1V6aExoaXhJQldycW8zVzZtTjhuUTA3ajE1YXByMExrXzktUk1VYlgwOHVGdDNYTmMya2ZIWHdfcDVWeHFsaTJoV2JaMENVLWp2a2tRcEY1LW5fRmdGU09FWEhnMUExT1prbFBodC1HV0FwekNvVVU5S1V2S1lKNlpn0gGSAkFVX3lxTE50Z3RxaDVaVVhEemkwYjNPQ2JhejJwLUZ3dmlJRWhuR1FIUUdMOVE5T3U2REgxemdxMzFBWl9xd3dPVk5Oa2dzSHVBejlNYXJZemFwSE1WWEx2MHJ2STlEbGlxSEw0bldaVGZ6X3FTd0tnMXhsYmMxa0xERGVaUkdnNmpLMnI2VEdKSjhUcjdJeG44eWM0OHp4eS1PVDVrbE80TC1iSmt6Y3pCQ2Y4cndRbnA1LTdPRl9pNS1FZTRTU0Z6SjVCcEZycUxLUWdSNlNOZFNUcmpiaHJlQVFvS0VBdGoweDVRTUx1QzdTSzI1N3FDMWJUS2lZV01xNmFzNEs3c3VYZElYUlEzd1g2Q0x4RXc?oc=5",
-   "s": 1
+   "title": "Gold falls as dollar firms, traders eye Fed minutes - CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREtQU3M2Y0pvSzBRekoyRk5KclBkOVdDejI2cjN5OFhCUkZvSml6ck5mSFpGTDQza2ViM2gtZUpEMXlpOXo5WUQ2MzBnOWlzbUNxTzJEdHA5b0dFYmE3NV8wU3lTa3JoOTlRZWlOS1dsZ3k5bVg5WXlGSXhlbTdFSU9R0gGHAUFVX3lxTE16TnYzV3luRVB2aWtyQ2hLMnF4UGEwWVZ5Rjd2MTZvelQ4eDFBVGR2Q0R6VE1YT3hLQm9jZDVveDUzSGduNnN5MUFhS3ZkN2kwRVlMa0RfbVI3VjVYMWUtcjZvOVptVTN1bVQ4ZVFselVyeEY4cUplT1NfOVotdUlGWUZQUFdJSQ?oc=5",
+   "s": -2
   }
  ]
 }
