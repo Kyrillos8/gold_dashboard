@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-01T18:03+02:00",
- "base_date": "2027-01-01",
- "base_price": 4603,
- "target_date": "2027-01-02",
- "estimate": 4602,
- "low": 4570,
- "high": 4635,
- "change_pct": -0.02,
+ "generated": "2027-01-02T16:48+02:00",
+ "base_date": "2027-01-02",
+ "base_price": 4602,
+ "target_date": "2027-01-03",
+ "estimate": 4593,
+ "low": 4561,
+ "high": 4626,
+ "change_pct": -0.19,
  "direction": "Flat",
  "trend_pct_per_day": -0.37,
- "news_tone": 0.29,
- "news_up": 9,
- "news_down": 5,
+ "news_tone": 0.0,
+ "news_up": 4,
+ "news_down": 4,
  "news_total": 40,
  "headlines": [
   {
@@ -20,23 +20,18 @@
    "s": 1
   },
   {
-   "title": "Gold, silver price outlook 2027: Precious metals eye $4,500 as weaker dollar and Fed policy offer support - Livemint",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMVZhMjFpNl9hQkRkRVFRbzBvamdwaUoxTWxveS16MGNKTTAzM1NzWl9qS0NzSC1GR3NyV2JKMnozZ290REFYT1Y1RkpTMW9JX2dRdUpoQjBMQTZZSUtZR2dpeExUdlpXZG85XzViX2RkOGNycFVoS3R6VU9HaXh6Z3JCWW0zcGgtbmVzM0o2cWhJY01NSHkxT2JYR2NqVHltblEwQ0VJM08tRmZFWVU1Z3BhdDlDc1NBNjNLbS1LdlpDSndPU1M4WjZkclEwdndOZ3Atby12ZGZFd1g5SzRiam1fYncyb29kWkl1YVBGRkJxMVdDQnIzQVpR0gH_AUFVX3lxTFAzRkFnZjQwZktzcXNlMGlQdHdGUVcwd0JYNmNlT24tSTRlVWR0SmE3Q3RFWHJxb3ltaUItMnptS1R0ZmRsR0w3TnJFMFRRQ09ydDJXbDdOQUdZcEhFSkEyR3o1SFM1dFJMOVMtR3M1S0dYWVR2Y0lZU1VDSlp4QzM1dW9rOGpCMlZHQXAzekVYczJzaWROYWNKSi1ud3poTTNRb1N6ZkZ0T3VFR3h5eDZyWmJjcXhwc09EZE1UM1cxOWJ4b1d1NkR5RHd1T2Q0c1JHdk0wREtTdVI5REZESXZ5alRWZWNraDlJWml6MDJRZXBOWUhVOGxOdEVIZmpBTQ?oc=5",
-   "s": 1
+   "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
+   "s": -1
   },
   {
-   "title": "Gold Price Outlook Weakens as Fed Minutes Point to More Rate Hikes - CEOWORLD magazine",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVZmRTR4MU5sQ2FnU3RDSzJKOGs4WFlXd1pwMlFvVF95U2lzOVlydUFmVnI5ZHN2RnVoOWd6S2JLRWpHcE9IUTBQWFRhR0hvSnliQl9TWE1VYVNYNUxBa1dIY2JvN0g5YU1lQlRMMlVaWEpmTEhmRDlxckdOeDJfeTMzblBicHhwcGhKc2t4ZWNSdzZCWnllRXFHOUtyT2Ro?oc=5",
-   "s": -1
+   "title": "Experts make surprising forecasts about gold price prospects in 2027 - Laodong.vn",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRUo5OHJKSWp2LWZKRGh3aU1HemJkN1JVSWQ3blJEbk1UaDY2RjJUcC12RUh0VWJyZ0o0Qld4WWpDZzhaaHY2OUszeFFGVndZZlhKbENqWjFlQnJWQkNPTDd6SDVqWHBBSzFveWVBQ3RFc3VRY0NoMzltWWtHLUlNTklwd1RaRWVQU3FkV2FRbkFFTEZ4azUzei0ySGoxRGNIcG5SbUNDT25mOVM2N2FPZXlCUUc?oc=5",
+   "s": 1
   },
   {
    "title": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand - Kitco",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5",
-   "s": 1
-  },
-  {
-   "title": "Gold could gain 20% in 2027 as the Fed risks breaking the economy – Thorsten Polleit - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGdJVlBxMkhJZXJnZmtZdmdpSHZMcDFOa0huT25wRmUxdW1CNEFmOTk3bGRDU2Zua3g1SXQ4TzdZTlZoSWtFekNPV2tjM0s4WHFaM25RQy1EOU9vUXBvSnRPSGhOdEdVRUp4TTVoUUZEeVF1MTdQREplb250cTNaelZoQW51dGFRZDlHakUzaDIweWI1UHU0TGxNZzhXY2dWY0pMQUhxQjVlNGhpU21PSTRoTQ?oc=5",
    "s": 1
   },
   {
@@ -45,14 +40,19 @@
    "s": 1
   },
   {
-   "title": "Gold prices today, Thursday, December 31, 2026: Gold prices continue to move lower on the eve of the new year - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVm00TTdvYmxLU3ZOZWtqdURUV2d4eVFMYXIwQUltS05JMkZJaXdPWldkRTF2b0VwbUZBSk5xbHhqNWNTN0NObXdIbVBEZlY2OTdJVFN2eFhya2tpWkcwdzhSaDA4SGR2TGZGLVNKWlBYQURsWjMwd1RsT2dDUFVPMk5RNzhoWExOUWF0bEE4TVNSVEtpU1NHWWE4VGlZejFya05tcW4tRHlxNi1fMzlxdUYyVzFqSEl1V1BBQ0ZvSW9NeDZ6OWhMMC01aS1VbnRBTVBqMkh2dlYyWjAtNkw5MTFNTDJXbDB6Umk0Z0E5d2NUeWJXRlBVUUdzMUNVbVE3aDVUQjVFSHJYSHhUeUE?oc=5",
+   "title": "Gold Prices Plunge, but Deutsche Bank Still Forecasts $4,500 an Ounce by End-2027 - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03bjRJRTBHdUNURzBwX0stcGxtQUNTNlAxeW1FT3lTUGhTXzJXZTFSOEZtdDFodDNLYnhTV3M5ejBXa0xzVFVKLUhQa3NmUHZZTFpheGo3QlhVUURaaG5xZkZPNzE4X2tjRXdHYVg1YnlIQzVEWmc?oc=5",
    "s": -1
   },
   {
-   "title": "Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation’s Morrison - Kitco",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQem5nYm9Oa0hjbWI1UmRzbktGZlBJUGdfenMtUEdFbXN2TUVtcGFLeXBlRjdPX1NlVEVKN0hXVXg1MDctR2hOeTM5elMteGZPYzBuTUZKSjIxNDdJbTRpN2xwUjk1bmtUNmpkNFZ4X3NYOFdrWU5EZW1yOWxiczVrYVZRQkIxbDV0T05pczNBZjlQVFZrSGR6Mjd5SGJwZkNUdEctZzZaX096RDFnN2dhUlIyaE5ES2M?oc=5",
-   "s": 1
+   "title": "Gold prices in 2027: What do major banks predict after the 36% drop from its peak? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLThlbF9Ia0YwMUJzenlWRDBJeUozRkZldzVxTXVjUzhBU0V6ZmpXZjAzem1pQjNPSzV2MHlnbTNXMENvbDZsYm4zYzdFQjh3TmFOWTNPVXB1WXZrRDBZY05DSnNLaGhpdjgtUG1RZnZwUEV0S0hsUWZvSHJvWkR6eng5X1gxd0h5cWZlQ29Vem4xYWhy?oc=5",
+   "s": -1
+  },
+  {
+   "title": "Lower Gold Prices Set To Unlock A Volume Revival For India’s Jewellery Industry - Outlook Business",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUYzU2gzbVgtQ2E2a0Ixb2NxWDBRQ3NadUpOWm1sTDhKVnBGX0Q4djdOOVlVYWlmOTJRaGM3aWcxZ1BHYkJtNFZ2YTlCamhZRVYwTW05ZnlhbUk2QkdZb19wMWRZZDFDekRRUkk0Q3dDODRmSVlGRFpMMy0wVFo4Z25yLXV5ZUZ2bXlaOWdvdkk3Z0ZaRzRXMWs2SmxrNmtHM0VsOFFmQ3NNQ0NfSmQzckRGLWRxWGJQQ3FjbkFtbmJ6VVlVQmdZVWZn0gHXAUFVX3lxTFBnWk1jXzM0NUptWFRMYlR2RVZMOTdHMVFLUDJ2MU1ybEpzdXUtZmhRZ1B2WElmalRZaXJES2V5U3VxOEpyZ0oyUXFhWFpnOUxnZkdxTVFzSTI4b3JlNHlVeGlFSjdaN2N1Q3ZFdERtM1BtdUp5Z21VYm5ic0ZRb3lqb01QSWpLd1RNMUNPY0R0QjJmY21DVEVFMkp4ZVRHOWxyRUxXVGlkeDJ0VHhRSlI3S29vNGliU3lOaUMzZTN3aTFQWkJmcmxlT1hUV1hsMEFPZmIxZmZJ?oc=5",
+   "s": -1
   }
  ]
 }
